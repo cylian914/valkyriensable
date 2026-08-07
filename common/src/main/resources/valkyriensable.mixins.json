@@ -1,0 +1,35 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "tess.vs.valkyriensable.mixins.mixin",
+  "refmap": "${mod_id}.refmap.json",
+  "compatibilityLevel": "JAVA_18",
+  "mixins": [
+    "sable.AccesorVanillaChunkedSubLevelRenderData",
+    "sable.MixinActiveSableCompanion",
+    "sable.mixinClientSubLevelPunchHelper",
+    "sable.MixinPose3d",
+    "sable.MixinPose3dc",
+    "sable.MixinRapierPhysicsPipeline",
+    "sable.MixinServerSubLevel",
+    "sable.MixinSubLevel",
+    "sable.MixinSubLevelAssemblyHelper",
+    "sable.MixinSubLevelContainer",
+    "sable.SubLevelContainerMixin",
+    "sable.SubLevelHelperMixin",
+    "sable.SubLevelPhysicsSystemMixin",
+    "sable.replaceRyanhStupidMixin.BlockGetterMixin",
+    "sable.replaceRyanhStupidMixin.ClipContextAccesor",
+    "VS.MixinAbstractShipyardEntityHandler",
+    "VS.MixinChunkClaimImpl"
+  ],
+  "client": [
+    "DebugRendererMixin"
+  ],
+  "server": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+
