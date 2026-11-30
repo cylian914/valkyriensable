@@ -1,0 +1,53 @@
+package tess.vs.valkyriensable.mixins.mixin;
+
+
+import com.bawnorton.mixinsquared.adjuster.MixinAnnotationAdjusterRegistrar;
+import com.bawnorton.mixinsquared.canceller.MixinCancellerRegistrar;
+import org.objectweb.asm.tree.ClassNode;
+import org.spongepowered.asm.mixin.MixinEnvironment;
+import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
+import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
+import tess.vs.valkyriensable.mixins.mixinSquared.VaSaMixinBehavior;
+import tess.vs.valkyriensable.mixins.mixinSquared.VaSaMixinCanceller;
+
+import java.util.List;
+import java.util.Set;
+
+public class VaSaMixinPlugin implements IMixinConfigPlugin {
+    @Override
+    public void onLoad(String s) {
+        VaSaMixinCanceller.init();
+        System.setProperty("mixin.debug.export", "true");
+        MixinEnvironment.getDefaultEnvironment().setOption(MixinEnvironment.Option.DEBUG_EXPORT, true);
+    }
+
+    @Override
+    public String getRefMapperConfig() {
+        return "";
+    }
+
+    @Override
+    public boolean shouldApplyMixin(String s, String s1) {
+        return true;
+    }
+
+    @Override
+    public void acceptTargets(Set<String> set, Set<String> set1) {
+
+    }
+
+    @Override
+    public List<String> getMixins() {
+        return List.of();
+    }
+
+    @Override
+    public void preApply(String s, ClassNode classNode, String s1, IMixinInfo iMixinInfo) {
+
+    }
+
+    @Override
+    public void postApply(String s, ClassNode classNode, String s1, IMixinInfo iMixinInfo) {
+
+    }
+}

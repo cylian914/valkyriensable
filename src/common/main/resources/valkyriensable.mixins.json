@@ -1,0 +1,48 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "tess.vs.valkyriensable.mixins.mixin",
+  "refmap": "${mod_id}.refmap.json",
+  "compatibilityLevel": "JAVA_18",
+  "mixins": [
+    "sable.AccesorVanillaChunkedSubLevelRenderData",
+    "sable.MixinClientSubLevelPunchHelper",
+    "sable.MixinPose3d",
+    "sable.MixinPose3dc",
+    "sable.physicPipeline.MixinRapierPhysicsPipeline",
+    "sable.MixinSubLevelAssemblyHelper",
+    "sable.SubLevelHelperMixin",
+    "sable.minecraft.SubLevelWrapperManager.MixinClientLevel",
+    "sable.minecraft.SubLevelWrapperManager.MixinLevel",
+    "sable.minecraft.SubLevelWrapperManager.MixinMinecraft",
+    "sable.minecraft.SubLevelWrapperManager.MixinMinecraftServer",
+    "sable.minecraft.SubLevelWrapperManager.MixinServerLevel",
+    "sable.mixin2.replaceRyanhStupidMixin.BlockGetterMixin",
+    "sable.mixin2.replaceRyanhStupidMixin.ClipContextAccesor",
+    "sable.physicPipeline.MixinSubLevelPhysicsSystem",
+    "sable.storage.MixinPhysicsChunkTicketManager",
+    "sable.storage.MixinSubLevelHoldingCheckMap",
+    "sable.storage.MixinSubLevelSerializer",
+    "sable.storage.MixinSubLevelStorage",
+    "sable.storage.MixinSubLevelTrackingSystem",
+    "sable.subLevelWrapperManager.MixinServerSubLevelContainer",
+    "sable.subLevelWrapperManager.MixinSubLevelContainer",
+    "sable.sulevel.MixinMergedMassTracking",
+    "sable.sulevel.MixinServerSubLevel",
+    "sable.sulevel.MixinSubLevel",
+    "VS.MixinAbstractShipyardEntityHandler"
+  ],
+  "client": [
+    "sable.mixin2.client.Mixin2LevelRenderer"
+  ],
+  "server": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "plugin": "tess.vs.valkyriensable.mixins.mixin.VaSaMixinPlugin",
+  "mixinextras": {
+    "minVersion": "0.5.5"
+  }
+}
+

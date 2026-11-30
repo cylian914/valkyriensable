@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "tess.vs.valkyriensable.neoforge.mixins.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinPerfTest",
+    "PhysicsStaffClientHandlerMixin",
+    "mixin2.create.StickerBlockEntityMixin",
+    "mixin2.flywheel.BlockEntityStorageMixin",
+    "replaceRyanhStupidMixin.ClientHooksMixin"
+  ],
+  "client": [
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixinextras": {"minVersion": "0.5.5"}
+}

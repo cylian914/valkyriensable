@@ -1,0 +1,2471 @@
+tiny	2	0	obf	named
+c	org/valkyrienskies/core/impl/shadow/Kg	org/valkyrienskies/physics_api/dummy_impl/DummyVSPhysicsFactories
+	m	()Lorg/valkyrienskies/core/impl/shadow/IX;	a	getCollisionShapeFactory
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jx;	d	getLod1BlockRegistryFactory
+	m	()Lorg/valkyrienskies/core/impl/shadow/KT;	c	getVoxelChunk16Factory
+	m	()Lorg/valkyrienskies/core/impl/shadow/JQ;	b	getVsByteBufferFactory
+c	org/valkyrienskies/core/impl/shadow/Kh	org/valkyrienskies/physics_api/dummy_impl/DummyVoxelChunk16
+	f	Lorg/valkyrienskies/core/impl/shadow/Jw;	a	lod1BlockRegistry
+	f	Z	c	deleted
+	f	Z	b	baked
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jw;	c	getLod1BlockRegistry
+	m	(Lorg/valkyrienskies/core/impl/shadow/KY;)V	a	queueUpdate
+	m	()Z	a	isBaked
+	m	()Z	b	isDeleted
+	m	(Lorg/valkyrienskies/core/impl/shadow/JP;)V	a	bakeChunk
+c	org/valkyrienskies/core/impl/shadow/Ki	org/valkyrienskies/physics_api/dummy_impl/DummyVoxelChunk16Factory
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jw;)Lorg/valkyrienskies/core/impl/shadow/KS;	a	createEmptyVoxelChunk16
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jw;)Lorg/valkyrienskies/core/impl/shadow/Kh;	b	createEmptyVoxelChunk16
+c	org/valkyrienskies/core/impl/shadow/Jt$a	
+	m	(Lkotlin/jvm/internal/DefaultConstructorMarker;)V	<init>	
+		p	1	$constructor_marker	$constructor_marker
+c	org/valkyrienskies/core/impl/shadow/Kj	org/valkyrienskies/physics_api/dummy_impl/DummyVoxelShapeReference
+	m	()Lorg/joml/Vector3dc;	f	getVoxelOffset
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jw;	e	getLod1BlockRegistry
+	m	(IIILorg/valkyrienskies/core/impl/shadow/KS;)Lorg/valkyrienskies/physics_api_krunch/voxel/KrunchVoxelChunk16;	a	insertChunkReturnOld
+	m	(IIILorg/valkyrienskies/core/impl/shadow/KS;JJJ)V	a	insertChunkWithSourcePublication
+	m	(III)V	d	deleteChunk
+	m	(III)Lorg/valkyrienskies/physics_api_krunch/voxel/KrunchVoxelChunk16;	e	copyVoxel16Chunk
+	m	(IIILorg/valkyrienskies/core/impl/shadow/KS;)V	b	insertChunk
+	m	()I	d	getVoxelChunkCount
+	m	(III)Lorg/valkyrienskies/physics_api_krunch/voxel/KrunchUnsafeVoxelChunk16Reference;	h	getUnsafeVoxelChunk16Reference
+	m	(Lorg/joml/Vector3dc;)V	a	setVoxelOffset
+	m	(Lorg/joml/primitives/AABBi;)Z	a	getVoxelShapeAABB
+	m	()V	a	bakeVoxelShape
+	m	(III)Lorg/valkyrienskies/physics_api_krunch/voxel/KrunchVoxelChunk16;	c	deleteChunkReturnOld
+	m	(Z)V	a	setVoxelTerrainFullyLoaded
+	m	(IIIIII)V	a	setDefinedAABB
+c	org/valkyrienskies/core/impl/shadow/Kk	org/valkyrienskies/physics_api/dummy_impl/DummyWheelShapeReference
+	f	D	b	halfThickness
+	f	D	a	wheelRadius
+	f	I	c	pointShellSize
+	m	(I)V	a	setPointShellSize
+	m	()D	k_	getHalfThickness
+	m	()D	a	getWheelRadius
+	m	(D)V	a	setWheelRadius
+	m	(D)V	b	setHalfThickness
+	m	(DDI)V	<init>	
+		p	1	wheelRadius	wheelRadius
+		p	3	halfThickness	halfThickness
+		p	5	pointShellSize	pointShellSize
+	m	()I	c	getPointShellSize
+c	org/valkyrienskies/core/impl/shadow/ED$a	org/valkyrienskies/core/impl/shadow/ship/LoadedShipImpl$Compannion
+c	org/valkyrienskies/core/impl/shadow/Kl	org/valkyrienskies/physics_api/joints/D6Joint
+	f	Lorg/valkyrienskies/core/impl/shadow/JI;	o	localFrame1
+	f	Lorg/valkyrienskies/core/impl/shadow/Kl$k;	c	distanceLimit
+	f	Lorg/valkyrienskies/core/impl/shadow/JI;	m	localFrame0
+	f	Lorg/valkyrienskies/core/impl/shadow/Kl$j;	g	pyramidSwingLimit
+	f	Lorg/valkyrienskies/core/impl/shadow/Kl$g;	j	driveVelocity
+	f	Lorg/valkyrienskies/core/impl/shadow/Kl$i;	f	swingLimit
+	f	Lorg/valkyrienskies/core/impl/shadow/Kl$f;	i	drivePosition
+	f	Ljava/lang/Integer;	l	physicsBodyId0
+	f	Ljava/util/EnumMap;	h	drives
+	f	Ljava/lang/Integer;	n	physicsBodyId1
+	f	D	q	compliance
+	f	Lorg/valkyrienskies/core/impl/shadow/Kl$a;	e	twistLimit
+	f	Ljava/util/EnumMap;	d	linearLimits
+	f	Lorg/valkyrienskies/core/impl/shadow/Ks;	p	breakForceTorque
+	f	Ljava/util/EnumMap;	b	motions
+	f	Lorg/valkyrienskies/core/impl/shadow/Kr;	r	constraintType
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kl$f;	C	getSwingLimit
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kl$j;	A	getPyramidSwingLimit
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kl$g;	D	getTwistLimit
+	m	()Ljava/util/EnumMap;	l	component12
+	m	()Ljava/util/EnumMap;	x	getLinearLimits
+	m	()Ljava/util/EnumMap;	v	getMotions
+	m	()D	E	component15
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kl$a;	y	getDrivePosition
+	m	()Ljava/util/EnumMap;	B	getDrives
+	m	()Lorg/valkyrienskies/core/impl/shadow/Ks;	u	component5
+	m	(Ljava/lang/Integer;Lorg/valkyrienskies/core/impl/shadow/JI;Ljava/lang/Integer;Lorg/valkyrienskies/core/impl/shadow/JI;Lorg/valkyrienskies/core/impl/shadow/Ks;Ljava/util/EnumMap;Lorg/valkyrienskies/core/impl/shadow/Kl$k;Ljava/util/EnumMap;Lorg/valkyrienskies/core/impl/shadow/Kl$a;Lorg/valkyrienskies/core/impl/shadow/Kl$i;Lorg/valkyrienskies/core/impl/shadow/Kl$j;Ljava/util/EnumMap;Lorg/valkyrienskies/core/impl/shadow/Kl$f;Lorg/valkyrienskies/core/impl/shadow/Kl$g;D)Lorg/valkyrienskies/core/impl/shadow/Kl;	a	copy
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kl$k;	w	getDistanceLimit
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kr;	p	getConstraintType
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kl$i;	z	getDriveVelocity
+	m	(Lorg/valkyrienskies/core/impl/shadow/Kl;Ljava/lang/Integer;Lorg/valkyrienskies/core/impl/shadow/JI;Ljava/lang/Integer;Lorg/valkyrienskies/core/impl/shadow/JI;Lorg/valkyrienskies/core/impl/shadow/Ks;Ljava/util/EnumMap;Lorg/valkyrienskies/core/impl/shadow/Kl$k;Ljava/util/EnumMap;Lorg/valkyrienskies/core/impl/shadow/Kl$a;Lorg/valkyrienskies/core/impl/shadow/Kl$i;Lorg/valkyrienskies/core/impl/shadow/Kl$j;Ljava/util/EnumMap;Lorg/valkyrienskies/core/impl/shadow/Kl$f;Lorg/valkyrienskies/core/impl/shadow/Kl$g;DI)Lorg/valkyrienskies/core/impl/shadow/Kl;	a$default	copy$default
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	r	component2
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kl$a;	i	component9
+	m	()Ljava/lang/Integer;	s	component3
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	t	component4
+	m	()Ljava/lang/Integer;	q	component1
+	m	()Lorg/valkyrienskies/core/impl/shadow/Ks;	e	getBreakForceTorque
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kl$k;	g	component7
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kl$j;	k	component11
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kl$g;	n	component14
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kl$i;	j	component10
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kl$f;	m	component13
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	b	getLocalFrame0
+	m	()Ljava/lang/Integer;	c	getPhysicsBodyId1
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	d	getLocalFrame1
+	m	()Ljava/lang/Integer;	a	getPhysicsBodyId0
+	m	()D	o	getCompliance
+	m	()Ljava/util/EnumMap;	h	component8
+	m	()Ljava/util/EnumMap;	f	component6
+c	org/valkyrienskies/core/impl/shadow/Km	org/valkyrienskies/physics_api/joints/DistanceJoint
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	b	getLocalFrame0
+	m	()Ljava/lang/Integer;	c	getPhysicsBodyId1
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	d	getLocalFrame1
+	m	()Ljava/lang/Integer;	a	getPhysicsBodyId0
+	m	()Lorg/valkyrienskies/core/impl/shadow/Ks;	e	getBreakForceTorque
+	m	()D	o	getCompliance
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kr;	p	getConstraintType
+c	org/valkyrienskies/core/impl/shadow/Kn	org/valkyrienskies/physics_api/joints/FixedJoint
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	b	getLocalFrame0
+	m	()Ljava/lang/Integer;	c	getPhysicsBodyId1
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	d	getLocalFrame1
+	m	()Ljava/lang/Integer;	a	getPhysicsBodyId0
+	m	()Lorg/valkyrienskies/core/impl/shadow/Ks;	e	getBreakForceTorque
+	m	()D	o	getCompliance
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kr;	p	getConstraintType
+c	org/valkyrienskies/core/impl/shadow/Ka	org/valkyrienskies/physics_api/dummy_impl/DummyPhysicsBodyReference
+	f	Lorg/valkyrienskies/core/impl/shadow/JI;	p	kinematicTarget
+	f	I	b	physicsBodyId
+	f	Z	m	doFluidDrag
+	f	Lorg/joml/Vector3dc;	k	collisionShapeOffset
+	f	Lorg/valkyrienskies/physics_api/PoseVel;	d	poseVel
+	f	Lorg/valkyrienskies/core/impl/shadow/JC;	e	inertiaData
+	f	Lorg/valkyrienskies/core/impl/shadow/IY;	o	collisionShape
+	f	Z	f	isStatic
+	f	Lorg/valkyrienskies/core/impl/shadow/JH;	c	physicsWorldReference
+	f	D	l	staticFrictionCoefficient
+	f	Z	a	hasBeenDeleted
+	f	D	j	restitutionCoefficient
+	f	D	i	buoyantFactor
+	f	I	n	collisionMask
+	f	D	h	collisionShapeScaling
+	f	D	g	dynamicFrictionCoefficient
+	m	([BLjava/util/Map;Ljava/util/Map;)V	a	restoreFluidCheckpointWithReferences
+	m	()Lorg/valkyrienskies/physics_api/FluidBodyCheckpoint;	d	captureFluidCheckpointWithReferences
+	m	()Ljava/util/List;	y	liquidCollisionRegions
+	m	()I	z	fluidOutflowEventCount
+	m	(D)V	e	setBuoyantFactor
+	m	()Lorg/joml/Vector3dc;	m	getCollisionShapeOffset
+	m	()Z	v	isAsleep
+	m	([BLjava/util/Map;)V	a	restoreFluidCheckpoint
+	m	()Z	x	hasCompleteLiquidCollisionRegions
+	m	(D)V	a	setRestitutionCoefficient
+	m	(Lorg/joml/Vector3dc;)V	b	addRotDependentTorqueToNextPhysTick
+	m	()Z	r	getCollectLiquidCollisionRegions
+	m	()I	E	fluidSourceWithdrawalEventCount
+	m	(D)V	c	setCollisionShapeScaling
+	m	(Lorg/joml/Vector3dc;)V	d	addRotDependentForceToNextPhysTick
+	m	()Z	t	hasBeenDeleted
+	m	()Ljava/util/List;	D	drainFluidOutflowEvents
+	m	()Ljava/util/List;	H	drainFluidSourceWithdrawalEvents
+	m	([JI)I	a	readFluidSourceCompletionObservations
+	m	()Lorg/valkyrienskies/physics_api/PoseVel;	f	getPoseVel
+	m	()Z	h	isStatic
+	m	()I	p	getCollisionMask
+	m	(Z)V	b	setDoFluidDrag
+	m	(JIIIJJJZ)Z	a	acceptFluidSourceCompletion
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	q	getKinematicTarget
+	m	()Z	I	getHasBeenDeleted$physics_api
+	m	(I)Z	b	removeCollisionSegment
+	m	()D	u	liquidCollisionOverlap
+	m	(Lorg/valkyrienskies/core/impl/shadow/JC;)V	a	setInertiaData
+	m	()J	C	fluidTopologySnapshotPublicationId
+	m	([J)I	d	drainFluidSourceWithdrawalEvents
+	m	()J	A	droppedFluidOutflowEventCount
+	m	([J)I	b	drainFluidOutflowEventsWithEmissionData
+	m	()J	G	getLastEmittedFluidSourceWithdrawalSequence
+	m	()I	a	getPhysicsBodyId
+	m	(I)Ljava/util/List;	f	drainFluidSourceWithdrawalsWithPublication
+	m	()Lorg/valkyrienskies/core/impl/shadow/JH;	b	getPhysicsWorldReference
+	m	()Lorg/valkyrienskies/core/impl/shadow/JC;	g	getInertiaData
+	m	(Lorg/valkyrienskies/core/impl/shadow/IY;)V	a	setCollisionShape
+	m	()D	i	getDynamicFrictionCoefficient
+	m	(III[SZJJJ)I	a	publishFluidSourceCompletionChunk
+	m	([D)I	a	writeLiquidCollisionRegions
+	m	(I)Lorg/valkyrienskies/core/impl/shadow/Jf;	c	fluidFloodingSnapshot
+	m	(JIII)Z	a	acknowledgeFluidSourceWithdrawal
+	m	()D	k	getBuoyantFactor
+	m	(Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;)V	a	addInvariantForceAtPosToNextPhysTick
+	m	()Z	o	getDoFluidDrag
+	m	()V	s	wakeUp
+	m	(Lorg/joml/Vector3dc;)V	a	setCollisionShapeOffset
+	m	(Z)Lorg/valkyrienskies/core/impl/shadow/Ji;	d	openFluidGameplaySnapshot
+	m	(D)V	b	setDynamicFrictionCoefficient
+	m	(Lorg/joml/Vector3dc;)V	c	addInvariantTorqueToNextPhysTick
+	m	(D)V	d	setStaticFrictionCoefficient
+	m	(ILorg/valkyrienskies/core/impl/shadow/IY;Lorg/valkyrienskies/physics_api/PoseVel;DLorg/joml/Vector3dc;)Z	a	addCollisionSegment
+	m	(Lorg/joml/Vector3dc;)V	e	addInvariantForceToNextPhysTick
+	m	()[B	c	captureFluidCheckpoint
+	m	(Lorg/valkyrienskies/core/impl/shadow/JI;)V	a	setKinematicTarget
+	m	(Z)V	e	setHasBeenDeleted$physics_api
+	m	(Z)V	c	setCollectLiquidCollisionRegions
+	m	()I	w	liquidCollisionRegionCount
+	m	(Z)V	a	setStatic
+	m	(Lorg/joml/primitives/AABBd;)Z	a	getAABB
+	m	(Lorg/valkyrienskies/physics_api/PoseVel;)V	a	setPoseVel
+	m	(I)V	a	setCollisionMask
+	m	([J)I	e	readFluidSourceCompletionObservations
+	m	()J	B	fluidFloodingSnapshotPublicationId
+	m	([J)I	c	drainFluidOutflowEventsWithExactAmount
+	m	([J)I	a	drainFluidOutflowEvents
+	m	(I)Ljava/util/List;	g	drainFluidSourceWithdrawalEvents
+	m	()J	F	droppedFluidSourceWithdrawalEventCount
+	m	(I)Lorg/valkyrienskies/core/impl/shadow/Jt;	d	fluidTopologySnapshot
+	m	(ILorg/valkyrienskies/physics_api/PoseVel;)Z	a	setCollisionSegmentPoseVel
+	m	(I)Ljava/util/List;	e	drainFluidOutflowEvents
+	m	()D	j	getCollisionShapeScaling
+	m	([D)I	b	writeSegmentLiquidCollisionRegions
+	m	(JIIIJJJ)Z	a	publishFluidSourceCompletionCell
+	m	(Lorg/valkyrienskies/physics_api/PoseVel;Lorg/joml/Vector3dc;D)V	a	relocateWithFluid
+	m	()Lorg/valkyrienskies/core/impl/shadow/IY;	e	getCollisionShape
+	m	()D	l	getRestitutionCoefficient
+	m	(JIII)Z	b	acknowledgeStaleFluidSourceWithdrawal
+	m	()D	n	getStaticFrictionCoefficient
+c	org/valkyrienskies/core/impl/shadow/Kb	org/valkyrienskies/physics_api/dummy_impl/DummyPhysicsThreadPool
+	f	I	b	maxThreadCount
+	f	I	a	threadCount
+	m	(I)V	a	setThreadCount
+	m	(Ljava/util/List;D)Ljava/util/List;	a	simulateWorlds
+	m	()I	a	getThreadCount
+	m	()I	b	getMaxThreadCount
+c	org/valkyrienskies/core/impl/shadow/jS$a	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Kc	org/valkyrienskies/physics_api/dummy_impl/DummyPhysicsWorldReference
+	f	I	c	nextPhysicsBodyId
+	f	Z	d	hasBeenDeleted
+	f	Ljava/util/Map;	b	bodyMap
+	m	()Z	m	hasBeenDeleted
+	m	()Z	n	pollFluidInputs
+	m	(Lorg/joml/Vector3dc;D)Ljava/util/List;	a	preStep
+	m	(Lorg/valkyrienskies/core/impl/shadow/Kp;Z)Z	a	addConstraint
+	m	([BLjava/util/Map;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;)V	a	restorePhysicsTickCheckpoint
+	m	(II)V	b	enableCollisionBetweenBodies
+	m	(II)V	a	disableCollisionBetweenBodies
+	m	()V	g	deletePhysicsWorldResources
+	m	(IDLorg/joml/Vector3dc;Lorg/joml/Vector3dc;DLorg/joml/Vector3dc;Ljava/util/List;Lorg/joml/Vector3dc;Lorg/valkyrienskies/core/impl/shadow/Jl;[D)V	a	interceptFluidParcel
+	m	(Lorg/valkyrienskies/core/impl/shadow/IY;)Lorg/valkyrienskies/core/impl/shadow/JE;	a	createRigidBody
+	m	()J	b	getCompletedFluidInputSequence
+	m	()J	c	getLastCapturedFluidInputSequence
+	m	()V	o	postStep
+	m	(I[I)Z	a	clearRetainedFluid
+	m	(IJJLorg/joml/Vector3ic;[ID[D)V	a	absorbShallowFluid
+	m	(Ljava/lang/Integer;)V	a	setGroundBodyId
+	m	(IDLorg/joml/Vector3dc;Lorg/joml/Vector3dc;DLorg/joml/Vector3dc;Ljava/util/List;[D)V	a	interceptFluidParcel
+	m	(Lorg/joml/Vector3dc;Lorg/joml/Quaterniondc;Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;D[I)Lorg/valkyrienskies/core/impl/shadow/JL;	a	sweepBox
+	m	()Z	d	getSupportsFluidSourcePublications
+	m	(Lorg/joml/Vector3dc;D)V	b	prepareRestoredPhysicsTick
+	m	(I)Z	b	removeConstraint
+	m	(J)Lorg/valkyrienskies/physics_api/PhysicsGeometryCheckpoint;	a	capturePhysicsGeometryCheckpoint
+	m	(Lorg/joml/Vector3dc;DLorg/joml/Vector3dc;D[I)Lorg/valkyrienskies/core/impl/shadow/JL;	a	sweepSphere
+	m	(Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;D[I)Lorg/valkyrienskies/core/impl/shadow/JK;	b	rayTraceWithVel
+	m	(IJJLorg/joml/Vector3ic;[I[D)V	a	absorbSolidifyingFluid
+	m	(Lorg/valkyrienskies/core/impl/shadow/Kp;)Z	a	updateConstraint
+	m	([BLjava/util/Map;Ljava/util/Map;Ljava/util/Map;)V	a	restoreFluidWorldCheckpoint
+	m	()Ljava/util/List;	i	getConstraints
+	m	(IJJLorg/joml/Vector3ic;[IIID[D)V	a	absorbFluid
+	m	()Ljava/util/List;	h	getCollisionEvents
+	m	(Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;D[I)Lorg/valkyrienskies/core/impl/shadow/JJ;	a	rayTrace
+	m	(I)Z	a	deleteRigidBody
+	m	()Ljava/util/List;	l	getFractureEvents
+	m	()Lorg/valkyrienskies/physics_api/FluidWorldCheckpoint;	e	captureFluidWorldCheckpoint
+	m	()Ljava/util/List;	k	getConstraintsRemovedFromDeletedBodiesLastTick
+	m	()Lorg/valkyrienskies/physics_api/FluidWorldCheckpoint;	f	capturePhysicsTickCheckpoint
+	m	()Ljava/util/List;	j	getConstraintsBrokenLastTick
+c	org/valkyrienskies/core/impl/shadow/Kd	org/valkyrienskies/physics_api/dummy_impl/DummySphereShapeReference
+	f	D	a	radius
+	m	(D)V	<init>	
+		p	1	radius	radius
+	m	(Lorg/valkyrienskies/core/impl/shadow/Kd;DI)Lorg/valkyrienskies/core/impl/shadow/Kd;	a	copy$default
+	m	()D	a	getRadius
+	m	()D	b	component1
+	m	(D)V	a	setRadius
+	m	(D)Lorg/valkyrienskies/core/impl/shadow/Kd;	b	copy
+c	org/valkyrienskies/core/impl/shadow/Ke	org/valkyrienskies/physics_api/dummy_impl/DummyVSByteBuffer
+	m	()Ljava/nio/ByteBuffer;	a	getByteBuffer
+	m	()J	b	getDirectAddress
+	m	()I	c	getBufferSize
+c	org/valkyrienskies/core/impl/shadow/Kf	org/valkyrienskies/physics_api/dummy_impl/DummyVSByteBufferFactory
+	m	(I)Lorg/valkyrienskies/core/impl/shadow/JP;	a	createVSByteBuffer
+		p	1	size	size
+	m	()Lorg/valkyrienskies/core/impl/shadow/Ke;	a	createVSByteBuffer
+c	org/valkyrienskies/core/impl/shadow/kw	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Jv	org/valkyrienskies/physics_api/LiquidCollisionRegion
+	f	D	d	minZ
+	f	D	c	minY
+	f	D	b	minX
+	f	Lorg/valkyrienskies/core/impl/shadow/Jv$a;	a	Companion
+	f	D	i	fluidDensity
+	f	D	h	submergedRatio
+	f	D	g	maxZ
+	f	D	f	maxY
+	f	D	e	maxX
+	f	I	j	DOUBLES_PER_REGION
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jv;DDDDDDDDI)Lorg/valkyrienskies/core/impl/shadow/Jv;	a$default	copy$default
+	m	()D	a	getMinX
+	m	()D	b	getMinY
+	m	()D	g	getSubmergedRatio
+	m	()D	h	getFluidDensity
+	m	()D	i	component1
+	m	()D	j	component2
+	m	()D	c	getMinZ
+	m	()D	d	getMaxX
+	m	()D	e	getMaxY
+	m	()D	f	getMaxZ
+	m	()D	o	component7
+	m	()D	p	component8
+	m	(DDDDDDDD)Lorg/valkyrienskies/core/impl/shadow/Jv;	a	copy
+	m	()D	k	component3
+	m	()D	l	component4
+	m	()D	m	component5
+	m	()D	n	component6
+c	org/valkyrienskies/core/impl/shadow/KW	org/valkyrienskies/physics_api/voxel/updates/EmptyVoxelShapeUpdate
+	f	Z	a	overwriteExistingVoxels
+	m	(IIIZ)V	<init>	
+		p	1	regionX	regionX
+		p	2	regionY	regionY
+		p	3	regionZ	regionZ
+		p	4	overwriteExistingVoxels	overwriteExistingVoxels
+	m	()Lorg/valkyrienskies/core/impl/shadow/Lb;	d	getVoxelShapeUpdateType
+c	org/valkyrienskies/core/impl/shadow/Jw	org/valkyrienskies/physics_api/Lod1BlockRegistry
+	f	I	d	AIR_BLOCK_STATE_ID
+	f	I	c	LIQUID_AIR_BLOCK_STATE_ID
+	f	Lorg/valkyrienskies/core/impl/shadow/Jw$a;	a	Companion
+	f	I	b	SOLID_AIR_BLOCK_STATE_ID
+	m	(ILorg/valkyrienskies/core/impl/shadow/JP;)Lorg/valkyrienskies/core/impl/shadow/KL;	a	getLod1SolidBlockState
+	m	(ILorg/valkyrienskies/core/impl/shadow/JP;)Lorg/valkyrienskies/core/impl/shadow/KG;	c	getLod1BlockState
+	m	(ILorg/valkyrienskies/core/impl/shadow/JP;)Lorg/valkyrienskies/core/impl/shadow/KJ;	b	getLod1LiquidBlockState
+	m	(Lorg/valkyrienskies/core/impl/shadow/JP;)Ljava/util/Map;	a	getAllLod1SolidBlockStates
+	m	(Lorg/valkyrienskies/core/impl/shadow/JP;)Ljava/util/Map;	b	getAllLod1LiquidBlockStates
+	m	(Lorg/valkyrienskies/core/impl/shadow/KJ;Lorg/valkyrienskies/core/impl/shadow/JP;)V	a	registerLod1LiquidBlockState
+	m	(Lorg/valkyrienskies/core/impl/shadow/KL;Lorg/valkyrienskies/core/impl/shadow/JP;)V	a	registerLod1SolidBlockState
+	m	(Lorg/valkyrienskies/core/impl/shadow/JP;)Ljava/util/Map;	c	getAllLod1BlockStates
+	m	()Lorg/valkyrienskies/core/impl/shadow/KG;	d	getAirBlockState
+	m	()Lorg/valkyrienskies/core/impl/shadow/KL;	b	getSolidAirBlockState
+	m	()Lorg/valkyrienskies/core/impl/shadow/KJ;	c	getLiquidAirBlockState
+	m	()Z	a	isDeleted
+	m	(III)Lorg/valkyrienskies/core/impl/shadow/KG;	a	registerLod1BlockState
+c	org/valkyrienskies/core/impl/shadow/KX	org/valkyrienskies/physics_api/voxel/updates/IVoxelShapeUpdate
+	m	()Lorg/valkyrienskies/core/impl/shadow/Lb;	d	getVoxelShapeUpdateType
+c	org/valkyrienskies/core/impl/shadow/Jx	org/valkyrienskies/physics_api/Lod1BlockRegistryFactory
+	m	(Lorg/valkyrienskies/core/impl/shadow/JP;)Lorg/valkyrienskies/core/impl/shadow/Jw;	a	createLod1BlockRegistry
+c	org/valkyrienskies/core/impl/shadow/kz	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Jy	org/valkyrienskies/physics_api/Lod1DisplacementBlockRegistry
+	f	I	e	DISPLACEMENT_AIR_BLOCK_STATE_ID
+	f	Lorg/valkyrienskies/core/impl/shadow/Jy$a_;	a_	Companion
+	m	()Lorg/valkyrienskies/core/impl/shadow/KH;	e	getDisplacementAirBlockState
+	m	(ILorg/valkyrienskies/core/impl/shadow/JP;)Lorg/valkyrienskies/core/impl/shadow/KH;	d	getLod1DisplacementBlockState
+c	org/valkyrienskies/core/impl/shadow/KZ	org/valkyrienskies/physics_api/voxel/updates/SparseVoxelShapeUpdate
+	m	()Lorg/valkyrienskies/core/impl/shadow/Lb;	d	getVoxelShapeUpdateType
+c	org/valkyrienskies/core/impl/shadow/Jz	org/valkyrienskies/physics_api/Lod1FluidBoundaryRegistry
+	m	(ILorg/valkyrienskies/core/impl/shadow/KI;)V	a	registerFluidBoundary
+	m	(I)Lorg/valkyrienskies/core/impl/shadow/KI;	a	getFluidBoundary
+c	org/valkyrienskies/core/impl/shadow/Jn	org/valkyrienskies/physics_api/FluidParcelReceiverPose
+	f	D	c	scale
+	f	Lorg/joml/Vector3dc;	b	localOrigin
+	f	Lorg/valkyrienskies/core/impl/shadow/JI;	a	pose
+	m	(Lorg/valkyrienskies/core/impl/shadow/JI;Lorg/joml/Vector3dc;D)V	<init>	
+		p	1	pose	pose
+		p	2	localOrigin	localOrigin
+		p	3	scale	scale
+c	org/valkyrienskies/core/impl/shadow/KO	org/valkyrienskies/physics_api/voxel/Lod1SolidCollisionShapeType
+	m	(Ljava/lang/String;I)V	<init>	
+		p	1	$enum$name	$enum$name
+		p	2	$enum$ordinal	$enum$ordinal
+	m	()[Lorg/valkyrienskies/core/impl/shadow/KO;	a	$values
+c	org/valkyrienskies/core/impl/shadow/Jo	org/valkyrienskies/physics_api/FluidSourceHistoryRestoreBody
+	m	([BLjava/util/Map;Ljava/util/Map;JJJ)V	a	restoreFluidCheckpointBeforeGamePublication
+c	org/valkyrienskies/core/impl/shadow/KP	org/valkyrienskies/physics_api/voxel/LodBlockBoundingBox
+c	org/valkyrienskies/core/impl/shadow/kq	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Jp	org/valkyrienskies/physics_api/FluidSourceHistoryRestoreWorld
+	m	([BLjava/util/Map;Ljava/util/Map;Ljava/util/Map;JJJ)V	a	restoreFluidWorldCheckpointBeforeGamePublication
+c	org/valkyrienskies/core/impl/shadow/Jq	org/valkyrienskies/physics_api/FluidSourceWithdrawalEvent
+	f	I	i	fillAmount
+	f	J	j	sourceProducerHigh
+	f	I	h	fluidId
+	f	I	g	sourcePositionZ
+	f	I	f	sourcePositionY
+	f	I	e	sourcePositionX
+	f	I	d	destinationBodyId
+	f	J	c	sourceRevision
+	f	J	b	sequence
+	f	Lorg/valkyrienskies/core/impl/shadow/Jq$a;	a	Companion
+	f	I	m	LONGS_PER_EVENT
+	f	J	l	sourceGameSequence
+	f	J	k	sourceProducerLow
+	m	()I	d	component7
+	m	()I	e	component6
+	m	()I	f	component5
+	m	()I	g	component4
+	m	()J	a	getSequence
+	m	()J	b	getSourceGameSequence
+	m	()I	c	component8
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jq;JJIIIIIIJJJI)Lorg/valkyrienskies/core/impl/shadow/Jq;	a$default	copy$default
+	m	()J	m	getSourceProducerLow
+	m	()I	n	getDestinationBodyId
+	m	()I	o	getFillAmount
+	m	()I	h	component3
+	m	()J	i	component9
+	m	()J	j	component2
+	m	()J	k	component1
+	m	(JJIIIIIIJJJ)Lorg/valkyrienskies/core/impl/shadow/Jq;	a	copy
+	m	()J	l	getSourceProducerHigh
+	m	()J	u	component10
+	m	()J	v	component11
+	m	()I	p	getFluidId
+	m	()I	q	getSourcePositionX
+	m	()I	r	getSourcePositionY
+	m	()I	s	getSourcePositionZ
+	m	()J	t	getSourceRevision
+c	org/valkyrienskies/core/impl/shadow/ks	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Jr	org/valkyrienskies/physics_api/FluidSurfaceConstituent
+	f	D	b	amount
+	f	I	a	fluidId
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jr;IDI)Lorg/valkyrienskies/core/impl/shadow/Jr;	a	copy$default
+	m	(ID)V	<init>	
+		p	1	fluidId	fluidId
+		p	2	amount	amount
+c	org/valkyrienskies/core/impl/shadow/KS	org/valkyrienskies/physics_api/voxel/VoxelChunk16
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jw;	c	getLod1BlockRegistry
+	m	(Lorg/valkyrienskies/core/impl/shadow/KY;)V	a	queueUpdate
+	m	()Z	a	isBaked
+	m	()Z	b	isDeleted
+	m	(Lorg/valkyrienskies/core/impl/shadow/JP;)V	a	bakeChunk
+c	org/valkyrienskies/core/impl/shadow/Js	org/valkyrienskies/physics_api/FluidSurfaceRegion
+	f	D	d	normalZ
+	f	D	c	normalY
+	f	D	b	normalX
+	f	Lorg/valkyrienskies/core/impl/shadow/Jc;	h	current
+	f	I	a	bounds
+	f	Ljava/util/List;	g	constituents
+	f	D	f	upperProjection
+	f	D	e	lowerProjection
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jc;	p	getCurrent
+	m	()D	b	component2
+	m	(IDDDDDLjava/util/List;Lorg/valkyrienskies/core/impl/shadow/Jc;)Lorg/valkyrienskies/core/impl/shadow/Js;	a	copy
+	m	()I	a	component1
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jc;	h	component8
+	m	()D	j	getNormalX
+	m	()D	c	component3
+	m	()D	d	component4
+	m	()I	i	getBounds
+	m	()D	e	component5
+	m	()Ljava/util/List;	g	component7
+	m	()D	f	component6
+	m	(Lorg/valkyrienskies/core/impl/shadow/Js;IDDDDDLjava/util/List;Lorg/valkyrienskies/core/impl/shadow/Jc;I)Lorg/valkyrienskies/core/impl/shadow/Js;	a$default	copy$default
+	m	()D	k	getNormalY
+	m	()D	l	getNormalZ
+	m	()D	m	getLowerProjection
+	m	()Ljava/util/List;	o	getConstituents
+	m	()D	n	getUpperProjection
+c	org/valkyrienskies/core/impl/shadow/KT	org/valkyrienskies/physics_api/voxel/VoxelChunk16Factory
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jw;)Lorg/valkyrienskies/core/impl/shadow/KS;	a	createEmptyVoxelChunk16
+c	org/valkyrienskies/core/impl/shadow/ku	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Jt	org/valkyrienskies/physics_api/FluidTopologySnapshot
+	f	I	h	LONGS_PER_HEADER
+	f	I	f	totalDomainVoxelCount
+	f	Lorg/valkyrienskies/core/impl/shadow/Jt$a;	a	Companion
+	f	Z	e	valid
+	f	Z	d	enabled
+	f	J	c	sourceRevision
+	f	J	b	publicationId
+	f	Ljava/util/List;	g	voxels
+	m	()Z	j	getEnabled
+	m	(JJZZILjava/util/List;)Lorg/valkyrienskies/core/impl/shadow/Jt;	a	copy
+	m	()Z	k	getValid
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jt;JJZZILjava/util/List;I)Lorg/valkyrienskies/core/impl/shadow/Jt;	a$default	copy$default
+	m	()I	e	component5
+	m	()J	h	getPublicationId
+	m	()J	a	component1
+	m	()J	b	component2
+	m	()I	l	getTotalDomainVoxelCount
+	m	()J	i	getSourceRevision
+	m	()Ljava/util/List;	f	component6
+	m	()Ljava/util/List;	m	getVoxels
+	m	()Z	g	getTruncated
+	m	()Z	c	component3
+	m	()Z	d	component4
+c	org/valkyrienskies/core/impl/shadow/KU	org/valkyrienskies/physics_api/voxel/updates/DeleteVoxelShapeUpdate
+	m	()Lorg/valkyrienskies/core/impl/shadow/Lb;	d	getVoxelShapeUpdateType
+	m	(III)V	<init>	
+		p	1	regionX	regionX
+		p	2	regionY	regionY
+		p	3	regionZ	regionZ
+c	org/valkyrienskies/core/impl/shadow/Ju	org/valkyrienskies/physics_api/FluidTopologyVoxel
+	f	I	i	FLAG_EXTERIOR_REACHABLE
+	f	I	h	FLAG_OPEN_CONTAINER
+	f	I	g	FLAG_SEALED_INTERIOR
+	f	Lorg/valkyrienskies/core/impl/shadow/Ju$a;	a	Companion
+	f	I	e	flags
+	f	I	d	positionZ
+	f	I	c	positionY
+	f	I	b	positionX
+	f	Ljava/util/List;	f	regions
+	f	I	k	LONGS_PER_VOXEL
+	f	I	j	FLAG_OPEN_CONTAINER_BOUNDARY
+	m	()Z	i	getOpenContainerBoundary
+	m	()I	d	component1
+	m	(IIIILjava/util/List;)Lorg/valkyrienskies/core/impl/shadow/Ju;	a	copy
+	m	()I	a	getFlags
+	m	()I	b	component3
+	m	()I	c	component2
+	m	()Ljava/util/List;	e	component5
+	m	()I	l	getPositionZ
+	m	()I	m	component4
+	m	(Lorg/valkyrienskies/core/impl/shadow/Ju;IIIILjava/util/List;I)Lorg/valkyrienskies/core/impl/shadow/Ju;	a$default	copy$default
+	m	()I	j	getPositionX
+	m	()I	k	getPositionY
+	m	()Z	f	getSealedInterior
+	m	()Z	g	getOpenContainer
+	m	()Z	h	getExteriorReachable
+	m	()Ljava/util/List;	n	getRegions
+c	org/valkyrienskies/core/impl/shadow/KV	org/valkyrienskies/physics_api/voxel/updates/DenseVoxelShapeUpdate
+	m	()Lorg/valkyrienskies/core/impl/shadow/Lb;	d	getVoxelShapeUpdateType
+c	org/valkyrienskies/core/impl/shadow/Jf	org/valkyrienskies/physics_api/FluidFloodingSnapshot
+	f	Lorg/valkyrienskies/core/impl/shadow/Jf$a;	a	Companion
+	f	I	f	LONGS_PER_HEADER
+	f	I	d	totalFloodedVoxelCount
+	f	J	c	sourceRevision
+	f	J	b	publicationId
+	f	Ljava/util/List;	e	voxels
+	m	()Ljava/util/List;	d	component4
+	m	(JJILjava/util/List;)Lorg/valkyrienskies/core/impl/shadow/Jf;	a	copy
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jf;JJILjava/util/List;I)Lorg/valkyrienskies/core/impl/shadow/Jf;	a$default	copy$default
+	m	()I	h	getTotalFloodedVoxelCount
+	m	()Ljava/util/List;	i	getVoxels
+	m	()Z	e	getTruncated
+	m	(JJILjava/util/List;)V	<init>	
+		p	1	publicationId	publicationId
+		p	3	sourceRevision	sourceRevision
+		p	5	totalFloodedVoxelCount	totalFloodedVoxelCount
+		p	6	voxels	voxels
+	m	()J	f	getPublicationId
+	m	()J	g	getSourceRevision
+	m	()J	a	component1
+	m	()J	b	component2
+	m	()I	c	component3
+c	org/valkyrienskies/core/impl/shadow/KG	org/valkyrienskies/physics_api/voxel/Lod1BlockState
+	f	Lorg/valkyrienskies/core/impl/shadow/KL;	a	lod1SolidBlockState
+	f	I	c	lod1BlockStateId
+	f	Lorg/valkyrienskies/core/impl/shadow/KJ;	b	lod1LiquidBlockState
+	m	(Lorg/valkyrienskies/core/impl/shadow/KL;Lorg/valkyrienskies/core/impl/shadow/KJ;I)V	<init>	
+		p	1	lod1SolidBlockState	lod1SolidBlockState
+		p	2	lod1LiquidBlockState	lod1LiquidBlockState
+		p	3	lod1BlockStateId	lod1BlockStateId
+c	org/valkyrienskies/core/impl/shadow/Jg	org/valkyrienskies/physics_api/FluidFloodingSnapshotKt
+	m	(I)Z	a	validFluidRegion
+		p	0	bounds	bounds
+c	org/valkyrienskies/core/impl/shadow/KH	org/valkyrienskies/physics_api/voxel/Lod1DisplacementBlockState
+	f	I	b	lod1DisplacementBlockStateId
+	f	Lorg/valkyrienskies/core/impl/shadow/KP;	a	boundingBox
+	m	(Lorg/valkyrienskies/core/impl/shadow/KP;I)V	<init>	
+		p	1	boundingBox	boundingBox
+		p	2	lod1DisplacementBlockStateId	lod1DisplacementBlockStateId
+c	org/valkyrienskies/core/impl/shadow/iZ$c	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Jh	org/valkyrienskies/physics_api/FluidGameplaySnapshotPage
+	f	Lorg/valkyrienskies/core/impl/shadow/Jf;	b	flooding
+	f	I	d	inspectedCells
+	f	Z	e	complete
+	f	Z	c	floodingIncluded
+	f	Lorg/valkyrienskies/core/impl/shadow/Jt;	a	topology
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jt;	f	getTopology
+	m	()Z	j	getComplete
+	m	()I	d	component4
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jt;	a	component1
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jt;Lorg/valkyrienskies/core/impl/shadow/Jf;ZIZ)V	<init>	
+		p	1	topology	topology
+		p	2	flooding	flooding
+		p	3	floodingIncluded	floodingIncluded
+		p	4	inspectedCells	inspectedCells
+		p	5	complete	complete
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jh;Lorg/valkyrienskies/core/impl/shadow/Jt;Lorg/valkyrienskies/core/impl/shadow/Jf;ZIZI)Lorg/valkyrienskies/core/impl/shadow/Jh;	a	copy$default
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jf;	g	getFlooding
+	m	()I	i	getInspectedCells
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jf;	b	component2
+	m	()Z	e	component5
+	m	()Z	h	getFloodingIncluded
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jt;Lorg/valkyrienskies/core/impl/shadow/Jf;ZIZ)Lorg/valkyrienskies/core/impl/shadow/Jh;	a	copy
+	m	()Z	c	component3
+c	org/valkyrienskies/core/impl/shadow/KI	org/valkyrienskies/physics_api/voxel/Lod1FluidBoundary
+	f	I	d	MASK_WORDS
+	f	I	c	RESOLUTION
+	f	[J	b	solidMask
+	m	([JLkotlin/jvm/internal/DefaultConstructorMarker;)V	<init>	
+		p	1	solidMask	solidMask
+		p	2	$constructor_marker	$constructor_marker
+	m	([J)V	<init>	
+		p	1	solidMask	solidMask
+	m	(III)Z	a	isSolid
+		p	1	x	x
+		p	2	y	y
+		p	3	z	z
+	m	(Ljava/lang/Iterable;)Lorg/valkyrienskies/core/impl/shadow/KI;	a	fromBoxes
+		p	0	boxes	boxes
+c	org/valkyrienskies/core/impl/shadow/Ji	org/valkyrienskies/physics_api/FluidGameplaySnapshotReader
+	m	(I)Lorg/valkyrienskies/core/impl/shadow/Jh;	a	readPage
+c	org/valkyrienskies/core/impl/shadow/KJ	org/valkyrienskies/physics_api/voxel/Lod1LiquidBlockState
+	f	F	c	dragCoefficient
+	f	F	b	density
+	f	I	e	lod1LiquidBlockStateId
+	f	Lorg/valkyrienskies/core/impl/shadow/KP;	a	boundingBox
+	f	Lorg/joml/Vector3f;	d	fluidVel
+	m	(Lorg/valkyrienskies/core/impl/shadow/KP;FFLorg/joml/Vector3f;I)V	<init>	
+		p	1	boundingBox	boundingBox
+		p	2	density	density
+		p	3	dragCoefficient	dragCoefficient
+		p	4	fluidVel	fluidVel
+		p	5	lod1LiquidBlockStateId	lod1LiquidBlockStateId
+c	org/valkyrienskies/core/impl/shadow/Jj	org/valkyrienskies/physics_api/FluidOutflowEmission
+	f	D	d	directionX
+	f	D	c	positionZ
+	f	D	b	positionY
+	f	D	a	positionX
+	f	Lorg/valkyrienskies/core/impl/shadow/Jl;	k	momentum
+	f	D	j	cellSize
+	f	D	i	velocityZ
+	f	D	h	velocityY
+	f	D	g	velocityX
+	f	D	f	directionZ
+	f	D	e	directionY
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jl;	k	component11
+	m	()D	s	getVelocityY
+	m	()D	t	getVelocityZ
+	m	()D	u	getCellSize
+	m	()D	a	component1
+	m	()D	b	component2
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jj;DDDDDDDDDDLorg/valkyrienskies/core/impl/shadow/Jl;I)Lorg/valkyrienskies/core/impl/shadow/Jj;	a$default	copy$default
+	m	()D	g	component7
+	m	()D	h	component8
+	m	()D	i	component9
+	m	()D	j	component10
+	m	()D	c	component3
+	m	()D	d	component4
+	m	()D	e	component5
+	m	()D	f	component6
+	m	()D	o	getDirectionX
+	m	()D	p	getDirectionY
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jl;	v	getMomentum
+	m	()D	q	getDirectionZ
+	m	(DDDDDDDDDDLorg/valkyrienskies/core/impl/shadow/Jl;)Lorg/valkyrienskies/core/impl/shadow/Jj;	a	copy
+	m	()D	r	getVelocityX
+	m	()D	l	getPositionX
+	m	()D	m	getPositionY
+	m	()D	n	getPositionZ
+c	org/valkyrienskies/core/impl/shadow/KK	org/valkyrienskies/physics_api/voxel/Lod1SolidBeltCollisionShape
+	f	Lorg/valkyrienskies/core/impl/shadow/KF;	d	beltType
+	f	Lorg/joml/Vector3fc;	e	topVel
+	f	Lorg/valkyrienskies/core/impl/shadow/KP;	a	overallBoundingBox
+	f	Ljava/util/List;	b	collisionPoints
+	f	Lorg/valkyrienskies/core/impl/shadow/KP;	c	localBoundingBox
+	m	()Ljava/util/List;	b	getCollisionPoints
+	m	()Lorg/valkyrienskies/core/impl/shadow/KO;	f	getCollisionShapeType
+	m	(Lorg/valkyrienskies/core/impl/shadow/KP;Ljava/util/List;Lorg/valkyrienskies/core/impl/shadow/KP;Lorg/valkyrienskies/core/impl/shadow/KF;Lorg/joml/Vector3fc;)V	<init>	
+		p	1	overallBoundingBox	overallBoundingBox
+		p	2	collisionPoints	collisionPoints
+		p	3	localBoundingBox	localBoundingBox
+		p	4	beltType	beltType
+		p	5	topVel	topVel
+	m	()Lorg/valkyrienskies/core/impl/shadow/KP;	a	getOverallBoundingBox
+c	org/valkyrienskies/core/impl/shadow/Jk	org/valkyrienskies/physics_api/FluidOutflowEvent
+	f	I	i	directionY
+	f	I	h	directionX
+	f	I	g	positionZ
+	f	I	f	positionY
+	f	I	e	positionX
+	f	Ljava/lang/Double;	r	untransferredFillAmountExact
+	f	J	d	sourceRevision
+	f	J	c	publicationId
+	f	Lorg/valkyrienskies/core/impl/shadow/Jj;	q	emission
+	f	J	b	sequence
+	f	Lorg/valkyrienskies/core/impl/shadow/Jk$a;	a	Companion
+	f	I	v	LONGS_PER_EVENT_WITH_MOMENTUM
+	f	D	p	relativeVelocityZ
+	f	I	u	LONGS_PER_EVENT_WITH_EXACT_AMOUNT
+	f	D	o	relativeVelocityY
+	f	I	t	LONGS_PER_EVENT_WITH_EMISSION
+	f	D	n	relativeVelocityX
+	f	I	s	LONGS_PER_EVENT
+	f	I	m	transferredFillAmount
+	f	I	l	fillAmount
+	f	I	k	fluidId
+	f	I	j	directionZ
+	m	(JJJIIIIIIIIID)V	<init>	
+		p	14	fillAmount	fillAmount
+		p	15	transferredFillAmount	transferredFillAmount
+		p	16	relativeVelocityX	relativeVelocityX
+		p	1	sequence	sequence
+		p	7	positionX	positionX
+		p	8	positionY	positionY
+		p	9	positionZ	positionZ
+		p	10	directionX	directionX
+		p	11	directionY	directionY
+		p	12	directionZ	directionZ
+		p	13	fluidId	fluidId
+		p	3	publicationId	publicationId
+		p	5	sourceRevision	sourceRevision
+	m	()Ljava/lang/Double;	I	getUntransferredFillAmountExact
+	m	()I	x	getPositionZ
+	m	()I	y	getDirectionX
+	m	()I	z	getDirectionY
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jj;	n	component16
+	m	()I	C	getFillAmount
+	m	()I	B	getFluidId
+	m	()I	A	getDirectionZ
+	m	()J	a	component1
+	m	()J	b	component2
+	m	()J	c	component3
+	m	()I	D	getTransferredFillAmount
+	m	()D	F	getRelativeVelocityY
+	m	()D	E	getRelativeVelocityX
+	m	(JJJIIIIIIIIIDDD)V	<init>	
+		p	20	relativeVelocityZ	relativeVelocityZ
+		p	18	relativeVelocityY	relativeVelocityY
+		p	14	fillAmount	fillAmount
+		p	15	transferredFillAmount	transferredFillAmount
+		p	16	relativeVelocityX	relativeVelocityX
+		p	1	sequence	sequence
+		p	7	positionX	positionX
+		p	8	positionY	positionY
+		p	9	positionZ	positionZ
+		p	10	directionX	directionX
+		p	11	directionY	directionY
+		p	12	directionZ	directionZ
+		p	13	fluidId	fluidId
+		p	3	publicationId	publicationId
+		p	5	sourceRevision	sourceRevision
+	m	()I	h	component8
+	m	()I	i	component9
+	m	()I	j	component10
+	m	()D	G	getRelativeVelocityZ
+	m	(JJJIIIIIIIIIDDDLorg/valkyrienskies/core/impl/shadow/Jj;Ljava/lang/Double;)Lorg/valkyrienskies/core/impl/shadow/Jk;	a	copy
+	m	(JJJIIIIIIIIIDDDLorg/valkyrienskies/core/impl/shadow/Jj;)V	<init>	
+		p	20	relativeVelocityZ	relativeVelocityZ
+		p	18	relativeVelocityY	relativeVelocityY
+		p	14	fillAmount	fillAmount
+		p	15	transferredFillAmount	transferredFillAmount
+		p	16	relativeVelocityX	relativeVelocityX
+		p	22	emission	emission
+		p	1	sequence	sequence
+		p	7	positionX	positionX
+		p	8	positionY	positionY
+		p	9	positionZ	positionZ
+		p	10	directionX	directionX
+		p	11	directionY	directionY
+		p	12	directionZ	directionZ
+		p	13	fluidId	fluidId
+		p	3	publicationId	publicationId
+		p	5	sourceRevision	sourceRevision
+	m	()Ljava/lang/Double;	o	component17
+	m	()I	v	getPositionX
+	m	()I	w	getPositionY
+	m	()I	p	getUntransferredFillAmount
+	m	()I	q	component11
+	m	()I	r	component12
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jk;JJJIIIIIIIIIDDDLorg/valkyrienskies/core/impl/shadow/Jj;Ljava/lang/Double;I)Lorg/valkyrienskies/core/impl/shadow/Jk;	a$default	copy$default
+	m	(JJJIIIIIIIIIDD)V	<init>	
+		p	18	relativeVelocityY	relativeVelocityY
+		p	14	fillAmount	fillAmount
+		p	15	transferredFillAmount	transferredFillAmount
+		p	16	relativeVelocityX	relativeVelocityX
+		p	1	sequence	sequence
+		p	7	positionX	positionX
+		p	8	positionY	positionY
+		p	9	positionZ	positionZ
+		p	10	directionX	directionX
+		p	11	directionY	directionY
+		p	12	directionZ	directionZ
+		p	13	fluidId	fluidId
+		p	3	publicationId	publicationId
+		p	5	sourceRevision	sourceRevision
+	m	()I	d	component4
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jj;	H	getEmission
+	m	()I	e	component5
+	m	()I	f	component6
+	m	()I	g	component7
+	m	(JJJIIIIIIIIIDDDLorg/valkyrienskies/core/impl/shadow/Jj;Ljava/lang/Double;)V	<init>	
+		p	20	relativeVelocityZ	relativeVelocityZ
+		p	18	relativeVelocityY	relativeVelocityY
+		p	14	fillAmount	fillAmount
+		p	15	transferredFillAmount	transferredFillAmount
+		p	16	relativeVelocityX	relativeVelocityX
+		p	22	emission	emission
+		p	23	untransferredFillAmountExact	untransferredFillAmountExact
+		p	1	sequence	sequence
+		p	7	positionX	positionX
+		p	8	positionY	positionY
+		p	9	positionZ	positionZ
+		p	10	directionX	directionX
+		p	11	directionY	directionY
+		p	12	directionZ	directionZ
+		p	13	fluidId	fluidId
+		p	3	publicationId	publicationId
+		p	5	sourceRevision	sourceRevision
+	m	()J	u	getSourceRevision
+	m	()D	k	component13
+	m	(JJJIIIIIIIII)V	<init>	
+		p	1	sequence	sequence
+		p	7	positionX	positionX
+		p	8	positionY	positionY
+		p	9	positionZ	positionZ
+		p	10	directionX	directionX
+		p	11	directionY	directionY
+		p	12	directionZ	directionZ
+		p	13	fluidId	fluidId
+		p	3	publicationId	publicationId
+		p	14	fillAmount	fillAmount
+		p	15	transferredFillAmount	transferredFillAmount
+		p	5	sourceRevision	sourceRevision
+	m	()D	l	component14
+	m	()D	m	component15
+	m	()J	s	getSequence
+	m	()J	t	getPublicationId
+c	org/valkyrienskies/core/impl/shadow/KL	org/valkyrienskies/physics_api/voxel/Lod1SolidBlockState
+	f	F	d	hardness
+	f	F	c	friction
+	f	F	b	elasticity
+	f	I	e	lod1SolidBlockStateId
+	f	Lorg/valkyrienskies/core/impl/shadow/KN;	a	collisionShape
+	m	(Lorg/valkyrienskies/core/impl/shadow/KN;FFFI)V	<init>	
+		p	1	collisionShape	collisionShape
+		p	2	elasticity	elasticity
+		p	3	friction	friction
+		p	4	hardness	hardness
+		p	5	lod1SolidBlockStateId	lod1SolidBlockStateId
+c	org/valkyrienskies/core/impl/shadow/Gg$a	org/valkyrienskies/core/impl/shadow/DisabledCollisionPair$Companion
+c	org/valkyrienskies/mod/util/AdvancedBlockWalker$BlockPosWithDistance	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Jl	org/valkyrienskies/physics_api/FluidParcelMomentum
+	f	D	d	angularMomentumPerMassZ
+	f	D	c	angularMomentumPerMassY
+	f	D	b	angularMomentumPerMassX
+	f	D	a	massDensity
+	f	D	j	inertiaPerMassYZ
+	f	D	i	inertiaPerMassXZ
+	f	D	h	inertiaPerMassXY
+	f	D	g	inertiaPerMassZZ
+	f	D	f	inertiaPerMassYY
+	f	D	e	inertiaPerMassXX
+	m	()D	s	getInertiaPerMassXZ
+	m	()D	t	getInertiaPerMassYZ
+	m	(DDDDDDDDDD)V	<init>	
+		p	19	inertiaPerMassYZ	inertiaPerMassYZ
+		p	1	massDensity	massDensity
+		p	7	angularMomentumPerMassZ	angularMomentumPerMassZ
+		p	9	inertiaPerMassXX	inertiaPerMassXX
+		p	3	angularMomentumPerMassX	angularMomentumPerMassX
+		p	5	angularMomentumPerMassY	angularMomentumPerMassY
+		p	15	inertiaPerMassXY	inertiaPerMassXY
+		p	17	inertiaPerMassXZ	inertiaPerMassXZ
+		p	11	inertiaPerMassYY	inertiaPerMassYY
+		p	13	inertiaPerMassZZ	inertiaPerMassZZ
+	m	()D	a	component1
+	m	()D	b	component2
+	m	()D	g	component7
+	m	()D	h	component8
+	m	()D	i	component9
+	m	()D	j	component10
+	m	()D	c	component3
+	m	()D	d	component4
+	m	()D	e	component5
+	m	()D	f	component6
+	m	()D	o	getInertiaPerMassXX
+	m	()D	p	getInertiaPerMassYY
+	m	()D	q	getInertiaPerMassZZ
+	m	()D	r	getInertiaPerMassXY
+	m	()D	k	getMassDensity
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jl;DDDDDDDDDDI)Lorg/valkyrienskies/core/impl/shadow/Jl;	a	copy$default
+	m	()D	l	getAngularMomentumPerMassX
+	m	(DDDDDDDDDD)Lorg/valkyrienskies/core/impl/shadow/Jl;	a	copy
+	m	()D	m	getAngularMomentumPerMassY
+	m	()D	n	getAngularMomentumPerMassZ
+c	org/valkyrienskies/core/impl/shadow/KM	org/valkyrienskies/physics_api/voxel/Lod1SolidBoxesCollisionShape
+	f	Lorg/valkyrienskies/core/impl/shadow/KP;	a	overallBoundingBox
+	f	Ljava/util/List;	c	solidBoxes
+	f	Ljava/util/List;	b	collisionPoints
+	f	Ljava/util/List;	d	negativeBoxes
+	m	()Ljava/util/List;	b	getCollisionPoints
+	m	(Lorg/valkyrienskies/core/impl/shadow/KP;Ljava/util/List;Ljava/util/List;Ljava/util/List;)V	<init>	
+		p	1	overallBoundingBox	overallBoundingBox
+		p	2	collisionPoints	collisionPoints
+		p	3	solidBoxes	solidBoxes
+		p	4	negativeBoxes	negativeBoxes
+	m	()Lorg/valkyrienskies/core/impl/shadow/KO;	f	getCollisionShapeType
+	m	()Lorg/valkyrienskies/core/impl/shadow/KP;	a	getOverallBoundingBox
+c	org/valkyrienskies/core/impl/shadow/Jm	org/valkyrienskies/physics_api/FluidParcelReceiver
+	f	I	a	bodyId
+	f	J	b	sourceRevision
+	f	Lorg/valkyrienskies/core/impl/shadow/Jn;	c	before
+	f	Lorg/valkyrienskies/core/impl/shadow/Jn;	d	after
+	m	(IJLorg/valkyrienskies/core/impl/shadow/Jn;Lorg/valkyrienskies/core/impl/shadow/Jn;)V	<init>	
+		p	1	bodyId	bodyId
+		p	2	sourceRevision	sourceRevision
+		p	4	before	before
+		p	5	after	after
+c	org/valkyrienskies/core/impl/shadow/KN	org/valkyrienskies/physics_api/voxel/Lod1SolidCollisionShape
+	m	()Ljava/util/List;	b	getCollisionPoints
+	m	()Lorg/valkyrienskies/core/impl/shadow/KO;	f	getCollisionShapeType
+	m	()Lorg/valkyrienskies/core/impl/shadow/KP;	a	getOverallBoundingBox
+c	org/valkyrienskies/core/impl/shadow/KA	org/valkyrienskies/physics_api/simevents/ContactEvent
+	m	()Ljava/util/List;	c	getContacts
+	m	()I	a	getBodyIdA
+	m	()I	b	getBodyIdB
+c	org/valkyrienskies/core/impl/shadow/Ja	org/valkyrienskies/physics_api/FluidBodyRetirement
+	m	(JIIIJJJZ)Z	a	acceptSourceCompletion
+		p	1	sequence	sequence
+		p	10	gameSequence	gameSequence
+		p	12	sourceConsumed	sourceConsumed
+		p	3	x	x
+		p	4	y	y
+		p	5	z	z
+		p	6	producerHigh	producerHigh
+		p	8	producerLow	producerLow
+	m	()V	g	cancelSourceRequests
+	m	(I)Z	c	spillRetainedWater
+	m	()I	e	sourceWithdrawalEventCount
+	m	(I)Ljava/util/List;	b	drainOutflows
+	m	()I	f	outflowEventCount
+	m	(I)Ljava/util/List;	a	drainSourceWithdrawals
+		p	1	maximumEvents	maximumEvents
+	m	()I	a	getPhysicsBodyId
+	m	()J	d	getLastEmittedFluidSourceWithdrawalSequence
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jb;I)V	a	holdMigrationTarget
+	m	()D	i	retainedWaterAmount
+	m	()V	b	commit
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jb;I[I[I)Z	a	migrateTo
+	m	(Lorg/valkyrienskies/physics_api/PoseVel;Lorg/joml/Vector3dc;DLorg/joml/Vector3dc;)Z	a	beginSpill
+		p	1	pose	pose
+		p	2	offset	offset
+		p	3	scale	scale
+		p	5	topologyOffset	topologyOffset
+	m	()Z	h	release
+	m	()Z	c	poll
+c	org/valkyrienskies/core/impl/shadow/KB	org/valkyrienskies/physics_api/simevents/FractureEventInfo
+	f	D	d	mass
+	f	Lorg/joml/Vector3dc;	e	comWorld
+	f	Lorg/joml/Vector3dc;	f	inheritedVel
+	f	I	b	parentSegmentId
+	f	I	a	parentBodyId
+	f	Ljava/util/List;	g	cells
+	f	Lorg/valkyrienskies/core/impl/shadow/KC;	c	reason
+	m	(IILorg/valkyrienskies/core/impl/shadow/KC;DLorg/joml/Vector3dc;Lorg/joml/Vector3dc;Ljava/util/List;)V	<init>	
+		p	1	parentBodyId	parentBodyId
+		p	2	parentSegmentId	parentSegmentId
+		p	3	reason	reason
+		p	4	mass	mass
+		p	6	comWorld	comWorld
+		p	7	inheritedVel	inheritedVel
+		p	8	cells	cells
+c	org/valkyrienskies/core/impl/shadow/jt$a	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/kc	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/KC	org/valkyrienskies/physics_api/simevents/FractureReason
+	m	(Ljava/lang/String;I)V	<init>	
+		p	1	$enum$name	$enum$name
+		p	2	$enum$ordinal	$enum$ordinal
+	m	()[Lorg/valkyrienskies/core/impl/shadow/KC;	a	$values
+c	org/valkyrienskies/core/impl/shadow/Jc	org/valkyrienskies/physics_api/FluidCurrent
+	f	D	d	angularVelocityX
+	f	D	c	velocityZ
+	f	D	b	velocityY
+	f	D	a	velocityX
+	f	D	f	angularVelocityZ
+	f	D	e	angularVelocityY
+	m	()D	a	component1
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jc;DDDDDDI)Lorg/valkyrienskies/core/impl/shadow/Jc;	a	copy$default
+	m	()D	b	component2
+	m	(DDDDDD)Lorg/valkyrienskies/core/impl/shadow/Jc;	a	copy
+	m	(DDDDDD)V	<init>	
+		p	1	velocityX	velocityX
+		p	7	angularVelocityX	angularVelocityX
+		p	9	angularVelocityY	angularVelocityY
+		p	3	velocityY	velocityY
+		p	5	velocityZ	velocityZ
+		p	11	angularVelocityZ	angularVelocityZ
+	m	()D	g	getVelocityX
+	m	()D	h	getVelocityY
+	m	()D	i	getVelocityZ
+	m	()D	j	getAngularVelocityX
+	m	()D	c	component3
+	m	()D	d	component4
+	m	()D	e	component5
+	m	()D	f	component6
+	m	()D	k	getAngularVelocityY
+	m	()D	l	getAngularVelocityZ
+c	org/valkyrienskies/core/impl/shadow/KD	org/valkyrienskies/physics_api/voxel/CollisionPoint
+	f	F	b	radius
+	f	Lorg/joml/Vector3fc;	a	pos
+	m	(Lorg/joml/Vector3fc;F)V	<init>	
+		p	1	pos	pos
+		p	2	radius	radius
+c	org/valkyrienskies/core/impl/shadow/Jd	org/valkyrienskies/physics_api/FluidFloodedRegion
+	f	D	c	height
+	f	I	b	fluidId
+	f	I	a	bounds
+	m	(Lorg/valkyrienskies/core/impl/shadow/Jd;IIDI)Lorg/valkyrienskies/core/impl/shadow/Jd;	a	copy$default
+	m	()D	c	component3
+	m	()D	f	getHeight
+	m	()I	d	getBounds
+	m	()I	e	getFluidId
+	m	()I	a	component1
+	m	(IID)Lorg/valkyrienskies/core/impl/shadow/Jd;	a	copy
+	m	()I	b	component2
+	m	(IID)V	<init>	
+		p	1	bounds	bounds
+		p	2	fluidId	fluidId
+		p	3	height	height
+c	org/valkyrienskies/core/impl/shadow/KE	org/valkyrienskies/physics_api/voxel/KrunchVoxelStates
+	f	I	e	LAVA_STATE
+	f	I	d	WATER_STATE
+	f	I	c	SOLID_STATE
+	f	I	b	AIR_STATE
+c	org/valkyrienskies/core/impl/shadow/Je	org/valkyrienskies/physics_api/FluidFloodedVoxel
+	f	I	g	pressureAmount
+	f	I	f	fillAmount
+	f	I	e	fluidId
+	f	I	d	positionZ
+	f	I	c	positionY
+	f	I	b	positionX
+	f	Lorg/valkyrienskies/core/impl/shadow/Je$a;	a	Companion
+	f	Ljava/util/List;	i	surfaceRegions
+	f	Ljava/util/List;	h	regions
+	f	I	j	LONGS_PER_VOXEL
+	m	(IIIIIILjava/util/List;Ljava/util/List;)V	<init>	
+		p	1	positionX	positionX
+		p	2	positionY	positionY
+		p	3	positionZ	positionZ
+		p	4	fluidId	fluidId
+		p	5	fillAmount	fillAmount
+		p	6	pressureAmount	pressureAmount
+		p	7	regions	regions
+		p	8	surfaceRegions	surfaceRegions
+	m	(IIIIII)V	<init>	
+		p	1	positionX	positionX
+		p	2	positionY	positionY
+		p	3	positionZ	positionZ
+		p	4	fluidId	fluidId
+		p	5	fillAmount	fillAmount
+		p	6	pressureAmount	pressureAmount
+	m	()I	d	getFluidId
+	m	()I	e	getFillAmount
+	m	()I	f	getPressureAmount
+	m	()I	a	getPositionX
+	m	(Lorg/valkyrienskies/core/impl/shadow/Je;IIIIIILjava/util/List;Ljava/util/List;I)Lorg/valkyrienskies/core/impl/shadow/Je;	a$default	copy$default
+	m	()I	b	getPositionY
+	m	()I	c	getPositionZ
+	m	()I	l	component4
+	m	()I	m	component5
+	m	(IIIIIILjava/util/List;Ljava/util/List;)Lorg/valkyrienskies/core/impl/shadow/Je;	a	copy
+	m	()I	n	component6
+	m	()Ljava/util/List;	h	getSurfaceRegions
+	m	()I	i	component1
+	m	()Ljava/util/List;	g	getRegions
+	m	()I	j	component2
+	m	()I	k	component3
+	m	()Ljava/util/List;	p	component8
+	m	()Ljava/util/List;	o	component7
+c	org/valkyrienskies/core/impl/shadow/KF	org/valkyrienskies/physics_api/voxel/Lod1BeltType
+	m	(Ljava/lang/String;I)V	<init>	
+		p	1	$enum$name	$enum$name
+		p	2	$enum$ordinal	$enum$ordinal
+	m	()[Lorg/valkyrienskies/core/impl/shadow/KF;	a	$values
+c	org/valkyrienskies/core/impl/shadow/EE$a_	org/valkyrienskies/core/impl/shadow/ship/client/LoadedClientShipImpl$Companion
+c	org/valkyrienskies/core/impl/shadow/JV	org/valkyrienskies/physics_api/dummy_impl/DummyCapsuleShapeReference
+	f	D	b	halfLength
+	f	D	a	radius
+	m	()D	c	component1
+	m	()D	d	component2
+	m	(DD)Lorg/valkyrienskies/core/impl/shadow/JV;	a	copy
+	m	()D	h_	getHalfLength
+	m	()D	a	getRadius
+	m	(DD)V	<init>	
+		p	1	radius	radius
+		p	3	halfLength	halfLength
+	m	(Lorg/valkyrienskies/core/impl/shadow/JV;DDI)Lorg/valkyrienskies/core/impl/shadow/JV;	a	copy$default
+	m	(D)V	a	setRadius
+	m	(D)V	b	setHalfLength
+c	org/valkyrienskies/core/impl/shadow/JW	org/valkyrienskies/physics_api/dummy_impl/DummyCollisionShapeFactory
+	m	(D)Lorg/valkyrienskies/core/impl/shadow/JN;	a	makeSphereShapeReference
+	m	()Lorg/valkyrienskies/core/impl/shadow/IZ;	a	makeCompoundShapeReference
+	m	(DD)Lorg/valkyrienskies/core/impl/shadow/IW;	a	makeCapsuleShapeReference
+	m	(Lorg/joml/Vector3ic;Lorg/joml/Vector3ic;Lorg/joml/primitives/AABBic;Lorg/valkyrienskies/core/impl/shadow/Jw;)Lorg/valkyrienskies/core/impl/shadow/JS;	a	makeVoxelShapeReference
+	m	(DDI)Lorg/valkyrienskies/core/impl/shadow/JT;	a	makeWheelShapeReference
+	m	(Lorg/joml/Vector3dc;)Lorg/valkyrienskies/core/impl/shadow/IV;	a	makeBoxShapeReference
+c	org/valkyrienskies/core/impl/shadow/JX	org/valkyrienskies/physics_api/dummy_impl/DummyCompoundShapeReference
+	f	Ljava/util/Map;	a	segments
+	m	(ILorg/valkyrienskies/core/impl/shadow/IY;Lorg/valkyrienskies/physics_api/PoseVel;DLorg/joml/Vector3dc;Lorg/valkyrienskies/core/impl/shadow/JB;)Lorg/valkyrienskies/core/impl/shadow/IZ$a;	a	makeNewSegment
+	m	()Ljava/util/Map;	a	getSegments
+	m	(I)Z	a	deleteSegment
+c	org/valkyrienskies/core/impl/shadow/JY	org/valkyrienskies/physics_api/dummy_impl/DummyLod1BlockRegistry
+	f	Z	h	_isDeleted
+	f	Lorg/valkyrienskies/core/impl/shadow/KG;	g	airBlockState
+	f	Lorg/valkyrienskies/core/impl/shadow/KL;	e	solidAirBlockState
+	f	Lorg/valkyrienskies/core/impl/shadow/KJ;	f	liquidAirBlockState
+	m	(ILorg/valkyrienskies/core/impl/shadow/JP;)Lorg/valkyrienskies/core/impl/shadow/KL;	a	getLod1SolidBlockState
+	m	(ILorg/valkyrienskies/core/impl/shadow/JP;)Lorg/valkyrienskies/core/impl/shadow/KG;	c	getLod1BlockState
+	m	(ILorg/valkyrienskies/core/impl/shadow/JP;)Lorg/valkyrienskies/core/impl/shadow/KJ;	b	getLod1LiquidBlockState
+	m	(Lorg/valkyrienskies/core/impl/shadow/JP;)Ljava/util/Map;	a	getAllLod1SolidBlockStates
+	m	(Lorg/valkyrienskies/core/impl/shadow/JP;)Ljava/util/Map;	b	getAllLod1LiquidBlockStates
+	m	(Lorg/valkyrienskies/core/impl/shadow/KJ;Lorg/valkyrienskies/core/impl/shadow/JP;)V	a	registerLod1LiquidBlockState
+	m	(Lorg/valkyrienskies/core/impl/shadow/KL;Lorg/valkyrienskies/core/impl/shadow/JP;)V	a	registerLod1SolidBlockState
+	m	(Lorg/valkyrienskies/core/impl/shadow/JP;)Ljava/util/Map;	c	getAllLod1BlockStates
+	m	()Lorg/valkyrienskies/core/impl/shadow/KG;	d	getAirBlockState
+	m	()Lorg/valkyrienskies/core/impl/shadow/KL;	b	getSolidAirBlockState
+	m	()Lorg/valkyrienskies/core/impl/shadow/KJ;	c	getLiquidAirBlockState
+	m	()Z	a	isDeleted
+	m	(III)Lorg/valkyrienskies/core/impl/shadow/KG;	a	registerLod1BlockState
+c	org/valkyrienskies/core/impl/shadow/jK$a	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/game/ships/ShipDataCommon	
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyTransform;)V	setFromTransform	
+		p	1	bodyTransform	bodyTransform
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;)V	unsafeSetKinematics	
+		p	1	bodyKinematics	bodyKinematics
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;)V	setKinematics	
+		p	1	newKinematic	newKinematic
+	m	(Ljava/lang/String;)V	setChunkClaimDimension	
+		p	1	newDimId	newDimId
+	m	(Ljava/lang/String;)V	setSlug	
+		p	1	newSlug	newSlug
+	m	(Ljava/lang/Long;)V	setBodyId	
+		p	1	newBID	newBID
+	m	(Lorg/joml/primitives/AABBic;)V	setShipAABB	
+		p	1	newShipAABB	newShipAABB
+c	org/valkyrienskies/core/impl/shadow/IZ$b	
+	m	(Lorg/valkyrienskies/core/impl/shadow/IZ;ILorg/valkyrienskies/core/impl/shadow/IY;Lorg/valkyrienskies/physics_api/PoseVel;DLorg/joml/Vector3dc;Lorg/valkyrienskies/core/impl/shadow/JB;ILjava/lang/Object;)Lorg/valkyrienskies/core/impl/shadow/IZ$a;	a	makeNewSegment$default
+c	org/valkyrienskies/core/impl/shadow/JZ	org/valkyrienskies/physics_api/dummy_impl/DummyLod1BlockRegistryFactory
+	m	(Lorg/valkyrienskies/core/impl/shadow/JP;)Lorg/valkyrienskies/core/impl/shadow/JY;	b	createLod1BlockRegistry
+	m	(Lorg/valkyrienskies/core/impl/shadow/JP;)Lorg/valkyrienskies/core/impl/shadow/Jw;	a	createLod1BlockRegistry
+c	org/valkyrienskies/core/impl/shadow/IZ$a	
+	m	()Lorg/valkyrienskies/core/impl/shadow/IY;	a	getCollisionShape
+	m	(Lorg/valkyrienskies/core/impl/shadow/IY;)V	a	setCollisionShape
+	m	(Lorg/valkyrienskies/physics_api/PoseVel;)V	a	setPoseVel
+	m	()Lorg/valkyrienskies/physics_api/PoseVel;	b	getPoseVel
+	m	()D	c	getCollisionShapeScaling
+	m	()Lorg/valkyrienskies/core/impl/shadow/JB;	e	getNextPoseVelFunction
+	m	()Lorg/joml/Vector3dc;	d	getCollisionShapeOffset
+	m	(D)V	a	setCollisionShapeScaling
+	m	(Lorg/joml/Vector3dc;)V	a	setCollisionShapeOffset
+	m	(Lorg/valkyrienskies/core/impl/shadow/JB;)V	a	setNextPoseVelFunction
+c	org/valkyrienskies/core/impl/shadow/jC$g	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/jn	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/JN	org/valkyrienskies/physics_api/SphereShapeReference
+	m	()D	a	getRadius
+	m	(D)V	a	setRadius
+c	org/valkyrienskies/core/impl/shadow/JP	org/valkyrienskies/physics_api/VSByteBuffer
+	m	()Ljava/nio/ByteBuffer;	a	getByteBuffer
+	m	()J	b	getDirectAddress
+	m	()I	c	getBufferSize
+c	org/valkyrienskies/core/impl/shadow/JQ	org/valkyrienskies/physics_api/VSByteBufferFactory
+	m	(I)Lorg/valkyrienskies/core/impl/shadow/JP;	a	createVSByteBuffer
+c	org/valkyrienskies/core/impl/shadow/JR	org/valkyrienskies/physics_api/VSPhysicsFactories
+	m	()Lorg/valkyrienskies/core/impl/shadow/IX;	a	getCollisionShapeFactory
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jx;	d	getLod1BlockRegistryFactory
+	m	()Lorg/valkyrienskies/core/impl/shadow/KT;	c	getVoxelChunk16Factory
+	m	()Lorg/valkyrienskies/core/impl/shadow/JQ;	b	getVsByteBufferFactory
+c	org/valkyrienskies/core/impl/shadow/JS	org/valkyrienskies/physics_api/VoxelShapeReference
+	m	()Lorg/joml/Vector3dc;	f	getVoxelOffset
+	m	()Lorg/valkyrienskies/core/impl/shadow/Jw;	e	getLod1BlockRegistry
+	m	(IIILorg/valkyrienskies/core/impl/shadow/KS;)Lorg/valkyrienskies/physics_api_krunch/voxel/KrunchVoxelChunk16;	a	insertChunkReturnOld
+	m	(IIILorg/valkyrienskies/core/impl/shadow/KS;JJJ)V	a	insertChunkWithSourcePublication
+	m	(III)V	d	deleteChunk
+	m	(III)Lorg/valkyrienskies/physics_api_krunch/voxel/KrunchVoxelChunk16;	e	copyVoxel16Chunk
+	m	(IIILorg/valkyrienskies/core/impl/shadow/KS;)V	b	insertChunk
+	m	()I	d	getVoxelChunkCount
+	m	(III)Lorg/valkyrienskies/physics_api_krunch/voxel/KrunchUnsafeVoxelChunk16Reference;	h	getUnsafeVoxelChunk16Reference
+	m	(Lorg/joml/Vector3dc;)V	a	setVoxelOffset
+	m	(Lorg/joml/primitives/AABBi;)Z	a	getVoxelShapeAABB
+	m	()V	a	bakeVoxelShape
+	m	(III)Lorg/valkyrienskies/physics_api_krunch/voxel/KrunchVoxelChunk16;	c	deleteChunkReturnOld
+	m	(Z)V	a	setVoxelTerrainFullyLoaded
+	m	(IIIIII)V	a	setDefinedAABB
+c	org/valkyrienskies/core/impl/shadow/JT	org/valkyrienskies/physics_api/WheelShapeReference
+	m	(I)V	a	setPointShellSize
+	m	()D	k_	getHalfThickness
+	m	()D	a	getWheelRadius
+	m	(D)V	a	setWheelRadius
+	m	(D)V	b	setHalfThickness
+	m	()I	c	getPointShellSize
+c	org/valkyrienskies/core/impl/shadow/JU	org/valkyrienskies/physics_api/dummy_impl/DummyBoxShapeReference
+	f	Lorg/joml/Vector3dc;	a	lengths
+	m	(Lorg/valkyrienskies/core/impl/shadow/JU;Lorg/joml/Vector3dc;I)Lorg/valkyrienskies/core/impl/shadow/JU;	a	copy$default
+	m	()Lorg/joml/Vector3dc;	a	getLengths
+	m	()Lorg/joml/Vector3dc;	b	component1
+	m	(Lorg/joml/Vector3dc;)V	a	setLengths
+	m	(Lorg/joml/Vector3dc;)Lorg/valkyrienskies/core/impl/shadow/JU;	b	copy
+c	org/valkyrienskies/core/impl/shadow/Ie	org/valkyrienskies/core/impl/shadow/ClassLogger
+	m	(Ljava/lang/Object;)Ljava/lang/Class;	a	getClass
+		p	0	object	object
+	m	(Ljava/lang/Object;Lkotlin/reflect/KProperty;)Lorg/apache/logging/log4j/Logger;	a	getLooger
+		p	1	object	object
+c	org/valkyrienskies/core/impl/shadow/JE$DefaultImpls	
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)[B	c	captureFluidCheckpoint
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)I	w	liquidCollisionRegionCount
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)Lorg/valkyrienskies/physics_api/FluidBodyCheckpoint;	d	captureFluidCheckpointWithReferences
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;I)Z	b	removeCollisionSegment
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;JIII)Z	b	acknowledgeStaleFluidSourceWithdrawal
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;I)Ljava/util/List;	g	drainFluidSourceWithdrawalEvents
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)I	z	fluidOutflowEventCount
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;I)Ljava/util/List;	e	drainFluidOutflowEvents
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;JIII)Z	a	acknowledgeFluidSourceWithdrawal
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;I)Ljava/util/List;	f	drainFluidSourceWithdrawalsWithPublication
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;III[SZJJJ)I	a	publishFluidSourceCompletionChunk
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;[D)I	b	writeSegmentLiquidCollisionRegions
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)J	F	droppedFluidSourceWithdrawalEventCount
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;[D)I	a	writeLiquidCollisionRegions
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)J	C	fluidTopologySnapshotPublicationId
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;Z)V	c	setCollectLiquidCollisionRegions
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)Ljava/util/List;	y	liquidCollisionRegions
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)J	A	droppedFluidOutflowEventCount
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)J	B	fluidFloodingSnapshotPublicationId
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;[J)I	e	readFluidSourceCompletionObservations
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;[BLjava/util/Map;Ljava/util/Map;)V	a	restoreFluidCheckpointWithReferences
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;[J)I	c	drainFluidOutflowEventsWithExactAmount
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;[J)I	d	drainFluidSourceWithdrawalEvents
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;[J)I	a	drainFluidOutflowEvents
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;[BLjava/util/Map;)V	a	restoreFluidCheckpoint
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;[J)I	b	drainFluidOutflowEventsWithEmissionData
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;ILorg/valkyrienskies/physics_api/PoseVel;)Z	a	setCollisionSegmentPoseVel
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;Lorg/valkyrienskies/physics_api/PoseVel;Lorg/joml/Vector3dc;D)V	a	relocateWithFluid
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)Ljava/util/List;	D	drainFluidOutflowEvents
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;JIIIJJJZ)Z	a	acceptFluidSourceCompletion
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)Ljava/util/List;	H	drainFluidSourceWithdrawalEvents
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;ILorg/valkyrienskies/core/impl/shadow/IY;Lorg/valkyrienskies/physics_api/PoseVel;DLorg/joml/Vector3dc;)Z	a	addCollisionSegment
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;Z)Lorg/valkyrienskies/core/impl/shadow/Ji;	d	openFluidGameplaySnapshot
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;IILjava/lang/Object;)Lorg/valkyrienskies/core/impl/shadow/Jf;	c$default	fluidFloodingSnapshot$default
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;I)Lorg/valkyrienskies/core/impl/shadow/Jt;	d	fluidTopologySnapshot
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;ZILjava/lang/Object;)Lorg/valkyrienskies/core/impl/shadow/Ji;	d$default	openFluidGameplaySnapshot$default
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)Z	x	hasCompleteLiquidCollisionRegions
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)I	E	fluidSourceWithdrawalEventCount
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)Z	v	getCollectLiquidCollisionRegions
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;ILorg/valkyrienskies/core/impl/shadow/IY;Lorg/valkyrienskies/physics_api/PoseVel;DLorg/joml/Vector3dc;ILjava/lang/Object;)Z	a$default	addCollisionSegment$default
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;IILjava/lang/Object;)Lorg/valkyrienskies/core/impl/shadow/Jt;	d$default	fluidTopologySnapshot$default
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;JIIIJJJ)Z	a	publishFluidSourceCompletionCell
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;)J	n	getLastEmittedFluidSourceWithdrawalSequence
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;I)Lorg/valkyrienskies/core/impl/shadow/Jf;	c	fluidFloodingSnapshot
+	m	(Lorg/valkyrienskies/core/impl/shadow/JE;[JI)I	a	readFluidSourceCompletionObservations
+c	org/valkyrienskies/core/impl/shadow/JF	org/valkyrienskies/physics_api/PhysicsThreadPool
+	m	(I)V	a	setThreadCount
+	m	(Ljava/util/List;D)Ljava/util/List;	a	simulateWorlds
+	m	()I	a	getThreadCount
+	m	()I	b	getMaxThreadCount
+c	org/valkyrienskies/core/impl/shadow/If	org/valkyrienskies/core/impl/shadow/VSLogerUtil
+	m	(Ljava/lang/String;)Lorg/apache/logging/log4j/Logger;	a	getLogger
+		p	0	name	name
+c	org/valkyrienskies/core/impl/shadow/JG	org/valkyrienskies/physics_api/PhysicsWorldPoseReader
+	m	([I)Ljava/util/List;	b	readBodyPoseVel
+c	org/valkyrienskies/core/impl/shadow/JH	org/valkyrienskies/physics_api/PhysicsWorldReference
+	f	Lorg/valkyrienskies/core/impl/shadow/JH$a;	a	Companion
+	m	()Z	m	hasBeenDeleted
+	m	()Z	n	pollFluidInputs
+	m	(Lorg/joml/Vector3dc;D)Ljava/util/List;	a	preStep
+	m	(Lorg/valkyrienskies/core/impl/shadow/Kp;Z)Z	a	addConstraint
+	m	([BLjava/util/Map;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;)V	a	restorePhysicsTickCheckpoint
+	m	(II)V	b	enableCollisionBetweenBodies
+	m	(II)V	a	disableCollisionBetweenBodies
+	m	()V	g	deletePhysicsWorldResources
+	m	(IDLorg/joml/Vector3dc;Lorg/joml/Vector3dc;DLorg/joml/Vector3dc;Ljava/util/List;Lorg/joml/Vector3dc;Lorg/valkyrienskies/core/impl/shadow/Jl;[D)V	a	interceptFluidParcel
+	m	(Lorg/valkyrienskies/core/impl/shadow/IY;)Lorg/valkyrienskies/core/impl/shadow/JE;	a	createRigidBody
+	m	()J	b	getCompletedFluidInputSequence
+	m	()J	c	getLastCapturedFluidInputSequence
+	m	()V	o	postStep
+	m	(I[I)Z	a	clearRetainedFluid
+	m	(IJJLorg/joml/Vector3ic;[ID[D)V	a	absorbShallowFluid
+	m	(Ljava/lang/Integer;)V	a	setGroundBodyId
+	m	(IDLorg/joml/Vector3dc;Lorg/joml/Vector3dc;DLorg/joml/Vector3dc;Ljava/util/List;[D)V	a	interceptFluidParcel
+	m	(Lorg/joml/Vector3dc;Lorg/joml/Quaterniondc;Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;D[I)Lorg/valkyrienskies/core/impl/shadow/JL;	a	sweepBox
+	m	()Z	d	getSupportsFluidSourcePublications
+	m	(Lorg/joml/Vector3dc;D)V	b	prepareRestoredPhysicsTick
+	m	(I)Z	b	removeConstraint
+	m	(J)Lorg/valkyrienskies/physics_api/PhysicsGeometryCheckpoint;	a	capturePhysicsGeometryCheckpoint
+	m	(Lorg/joml/Vector3dc;DLorg/joml/Vector3dc;D[I)Lorg/valkyrienskies/core/impl/shadow/JL;	a	sweepSphere
+	m	(Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;D[I)Lorg/valkyrienskies/core/impl/shadow/JK;	b	rayTraceWithVel
+	m	(IJJLorg/joml/Vector3ic;[I[D)V	a	absorbSolidifyingFluid
+	m	(Lorg/valkyrienskies/core/impl/shadow/Kp;)Z	a	updateConstraint
+	m	([BLjava/util/Map;Ljava/util/Map;Ljava/util/Map;)V	a	restoreFluidWorldCheckpoint
+	m	()Ljava/util/List;	i	getConstraints
+	m	(IJJLorg/joml/Vector3ic;[IIID[D)V	a	absorbFluid
+	m	()Ljava/util/List;	h	getCollisionEvents
+	m	(Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;D[I)Lorg/valkyrienskies/core/impl/shadow/JJ;	a	rayTrace
+	m	(I)Z	a	deleteRigidBody
+	m	()Ljava/util/List;	l	getFractureEvents
+	m	()Lorg/valkyrienskies/physics_api/FluidWorldCheckpoint;	e	captureFluidWorldCheckpoint
+	m	()Ljava/util/List;	k	getConstraintsRemovedFromDeletedBodiesLastTick
+	m	()Lorg/valkyrienskies/physics_api/FluidWorldCheckpoint;	f	capturePhysicsTickCheckpoint
+	m	()Ljava/util/List;	j	getConstraintsBrokenLastTick
+c	org/valkyrienskies/core/impl/shadow/ji	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/JI	org/valkyrienskies/physics_api/Pose
+	f	Lorg/joml/Vector3dc;	a	pos
+	f	Lorg/joml/Quaterniondc;	b	rot
+	m	(Lorg/valkyrienskies/core/impl/shadow/JI;Lorg/joml/Vector3dc;Lorg/joml/Quaterniondc;I)Lorg/valkyrienskies/core/impl/shadow/JI;	a$default	copy$default
+	m	(Lorg/joml/Vector3dc;Lorg/joml/Quaterniondc;)Lorg/valkyrienskies/core/impl/shadow/JI;	a	copy
+	m	()Lorg/joml/Vector3dc;	a	component1
+	m	()Lorg/joml/Vector3dc;	c	getPos
+	m	()Lorg/joml/Quaterniondc;	b	component2
+	m	()Lorg/joml/Quaterniondc;	d	getRot
+c	org/valkyrienskies/core/impl/shadow/Ii	org/valkyrienskies/core/impl/shadow/util/VectorUtil
+	m	(Lorg/joml/Quaterniondc;Lkotlin/jvm/functions/Function0;)V	a	isFiniteOrThrow
+		p	0	quaterniondc	quaterniondc
+		p	1	message	message
+	m	(Lorg/joml/Quaterniondc;Lkotlin/jvm/functions/Function0;)V	b	isNormelizedOrThow
+		p	0	quaterniondc	quaterniondc
+		p	1	message	message
+	m	(Lorg/joml/Vector3dc;Lkotlin/jvm/functions/Function0;)V	a	isFiniteOrThrow
+		p	0	vector3dc	vector3dc
+		p	1	message	message
+	m	(Lorg/joml/Vector3dc;)V	a	isFiniteOrThrow
+		p	0	vector3dc	vector3dc
+c	org/valkyrienskies/core/impl/shadow/kK	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/JJ	org/valkyrienskies/physics_api/RayCastResult
+	f	Lorg/valkyrienskies/core/impl/shadow/JJ$a;	a	Companion
+	m	()D	d	getStaticFrictionCoefficient
+	m	()Lorg/joml/Vector3dc;	c	getHitNormal
+	m	()D	e	getDynamicFrictionCoefficient
+	m	()D	f	getRestitutionCoefficient
+	m	()D	b	getDistance
+	m	()I	a	getHitBodyId
+c	org/valkyrienskies/core/impl/shadow/JK	org/valkyrienskies/physics_api/RayCastResultWithVelocity
+	m	()Lorg/joml/Vector3dc;	h	getAngularVelocity
+	m	()Lorg/joml/Vector3dc;	g	getVelocity
+c	org/valkyrienskies/core/impl/shadow/JL	org/valkyrienskies/physics_api/ShapeCastResult
+	f	Lorg/joml/Vector3dc;	e	normal
+	f	D	c	distance
+	f	Lorg/joml/Vector3dc;	f	velocity
+	f	Lorg/joml/Vector3dc;	g	angularVelocity
+	f	Lorg/joml/Vector3dc;	d	point
+	f	I	a	hitBodyId
+	f	J	b	segmentId
+	f	D	j	restitution
+	f	D	i	dynamicFriction
+	f	D	h	staticFriction
+	f	Z	l	geometrySupported
+	f	Z	k	initialOverlap
+	m	()I	a	component1
+	m	()J	b	component2
+	m	(IJDLorg/joml/Vector3dc;Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;DDDZZ)V	<init>	
+		p	1	hitBodyId	hitBodyId
+		p	2	segmentId	segmentId
+		p	12	dynamicFriction	dynamicFriction
+		p	16	initialOverlap	initialOverlap
+		p	17	geometrySupported	geometrySupported
+		p	14	restitution	restitution
+		p	4	distance	distance
+		p	6	point	point
+		p	7	normal	normal
+		p	8	velocity	velocity
+		p	9	angularVelocity	angularVelocity
+		p	10	staticFriction	staticFriction
+c	org/valkyrienskies/core/impl/shadow/jR$d	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/JA	org/valkyrienskies/physics_api/Lod1FluidMaterialRegistry
+c	org/valkyrienskies/core/impl/shadow/JB	org/valkyrienskies/physics_api/NextPoseVelFunction
+	m	()Lorg/valkyrienskies/physics_api/PoseVel;	a	getNextPoseVel
+c	org/valkyrienskies/core/impl/shadow/JC	org/valkyrienskies/physics_api/PhysicsBodyInertiaData
+	f	D	a	invMass
+	f	Lorg/joml/Matrix3dc;	b	invMOI
+	m	()Lorg/joml/Matrix3dc;	d	getInvMOI
+	m	()D	c	getInvMass
+	m	()Lorg/joml/Matrix3dc;	b	component2
+	m	(Lorg/valkyrienskies/core/impl/shadow/JC;DLorg/joml/Matrix3dc;I)Lorg/valkyrienskies/core/impl/shadow/JC;	a$default	copy$default
+	m	()D	a	component1
+	m	(DLorg/joml/Matrix3dc;)Lorg/valkyrienskies/core/impl/shadow/JC;	a	copy
+c	org/valkyrienskies/core/impl/shadow/jd	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/kE	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/JD	org/valkyrienskies/physics_api/PhysicsBodyInitializer
+	m	(Lorg/valkyrienskies/core/impl/shadow/JC;Lorg/valkyrienskies/physics_api/PoseVel;Lorg/joml/Vector3dc;DZIDDD)V	a	initializePhysicsProperties
+c	org/valkyrienskies/core/impl/shadow/am$a	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/JE	org/valkyrienskies/physics_api/PhysicsBodyReference
+	m	([BLjava/util/Map;Ljava/util/Map;)V	a	restoreFluidCheckpointWithReferences
+	m	()Lorg/valkyrienskies/physics_api/FluidBodyCheckpoint;	d	captureFluidCheckpointWithReferences
+	m	()Ljava/util/List;	y	liquidCollisionRegions
+	m	()I	z	fluidOutflowEventCount
+	m	(D)V	e	setBuoyantFactor
+	m	()Lorg/joml/Vector3dc;	m	getCollisionShapeOffset
+	m	()Z	v	isAsleep
+	m	([BLjava/util/Map;)V	a	restoreFluidCheckpoint
+	m	()Z	x	hasCompleteLiquidCollisionRegions
+	m	(D)V	a	setRestitutionCoefficient
+	m	(Lorg/joml/Vector3dc;)V	b	addRotDependentTorqueToNextPhysTick
+	m	()Z	r	getCollectLiquidCollisionRegions
+	m	()I	E	fluidSourceWithdrawalEventCount
+	m	(D)V	c	setCollisionShapeScaling
+	m	(Lorg/joml/Vector3dc;)V	d	addRotDependentForceToNextPhysTick
+	m	()Z	t	hasBeenDeleted
+	m	()Ljava/util/List;	D	drainFluidOutflowEvents
+	m	()Ljava/util/List;	H	drainFluidSourceWithdrawalEvents
+	m	([JI)I	a	readFluidSourceCompletionObservations
+	m	()Lorg/valkyrienskies/physics_api/PoseVel;	f	getPoseVel
+	m	()Z	h	isStatic
+	m	()I	p	getCollisionMask
+	m	(Z)V	b	setDoFluidDrag
+	m	(JIIIJJJZ)Z	a	acceptFluidSourceCompletion
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	q	getKinematicTarget
+	m	(I)Z	b	removeCollisionSegment
+	m	()D	u	liquidCollisionOverlap
+	m	(Lorg/valkyrienskies/core/impl/shadow/JC;)V	a	setInertiaData
+	m	()J	C	fluidTopologySnapshotPublicationId
+	m	([J)I	d	drainFluidSourceWithdrawalEvents
+	m	()J	A	droppedFluidOutflowEventCount
+	m	([J)I	b	drainFluidOutflowEventsWithEmissionData
+	m	()J	G	getLastEmittedFluidSourceWithdrawalSequence
+	m	()I	a	getPhysicsBodyId
+	m	(I)Ljava/util/List;	f	drainFluidSourceWithdrawalsWithPublication
+	m	()Lorg/valkyrienskies/core/impl/shadow/JH;	b	getPhysicsWorldReference
+	m	()Lorg/valkyrienskies/core/impl/shadow/JC;	g	getInertiaData
+	m	(Lorg/valkyrienskies/core/impl/shadow/IY;)V	a	setCollisionShape
+	m	()D	i	getDynamicFrictionCoefficient
+	m	(III[SZJJJ)I	a	publishFluidSourceCompletionChunk
+	m	([D)I	a	writeLiquidCollisionRegions
+	m	(I)Lorg/valkyrienskies/core/impl/shadow/Jf;	c	fluidFloodingSnapshot
+	m	(JIII)Z	a	acknowledgeFluidSourceWithdrawal
+	m	()D	k	getBuoyantFactor
+	m	(Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;)V	a	addInvariantForceAtPosToNextPhysTick
+	m	()Z	o	getDoFluidDrag
+	m	()V	s	wakeUp
+	m	(Lorg/joml/Vector3dc;)V	a	setCollisionShapeOffset
+	m	(Z)Lorg/valkyrienskies/core/impl/shadow/Ji;	d	openFluidGameplaySnapshot
+	m	(D)V	b	setDynamicFrictionCoefficient
+	m	(Lorg/joml/Vector3dc;)V	c	addInvariantTorqueToNextPhysTick
+	m	(D)V	d	setStaticFrictionCoefficient
+	m	(ILorg/valkyrienskies/core/impl/shadow/IY;Lorg/valkyrienskies/physics_api/PoseVel;DLorg/joml/Vector3dc;)Z	a	addCollisionSegment
+	m	(Lorg/joml/Vector3dc;)V	e	addInvariantForceToNextPhysTick
+	m	()[B	c	captureFluidCheckpoint
+	m	(Lorg/valkyrienskies/core/impl/shadow/JI;)V	a	setKinematicTarget
+	m	(Z)V	c	setCollectLiquidCollisionRegions
+	m	()I	w	liquidCollisionRegionCount
+	m	(Z)V	a	setStatic
+	m	(Lorg/joml/primitives/AABBd;)Z	a	getAABB
+	m	(Lorg/valkyrienskies/physics_api/PoseVel;)V	a	setPoseVel
+	m	(I)V	a	setCollisionMask
+	m	([J)I	e	readFluidSourceCompletionObservations
+	m	()J	B	fluidFloodingSnapshotPublicationId
+	m	([J)I	c	drainFluidOutflowEventsWithExactAmount
+	m	([J)I	a	drainFluidOutflowEvents
+	m	(I)Ljava/util/List;	g	drainFluidSourceWithdrawalEvents
+	m	()J	F	droppedFluidSourceWithdrawalEventCount
+	m	(I)Lorg/valkyrienskies/core/impl/shadow/Jt;	d	fluidTopologySnapshot
+	m	(ILorg/valkyrienskies/physics_api/PoseVel;)Z	a	setCollisionSegmentPoseVel
+	m	(I)Ljava/util/List;	e	drainFluidOutflowEvents
+	m	()D	j	getCollisionShapeScaling
+	m	([D)I	b	writeSegmentLiquidCollisionRegions
+	m	(JIIIJJJ)Z	a	publishFluidSourceCompletionCell
+	m	(Lorg/valkyrienskies/physics_api/PoseVel;Lorg/joml/Vector3dc;D)V	a	relocateWithFluid
+	m	()Lorg/valkyrienskies/core/impl/shadow/IY;	e	getCollisionShape
+	m	()D	l	getRestitutionCoefficient
+	m	(JIII)Z	b	acknowledgeStaleFluidSourceWithdrawal
+	m	()D	n	getStaticFrictionCoefficient
+c	org/valkyrienskies/core/impl/shadow/jV	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/jW	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/IV	org/valkyrienskies/physics_api/BoxShapeReference
+	m	()Lorg/joml/Vector3dc;	a	getLengths
+	m	(Lorg/joml/Vector3dc;)V	a	setLengths
+c	org/valkyrienskies/core/impl/shadow/IW	org/valkyrienskies/physics_api/CapsuleShapeReference
+	m	()D	h_	getHalfLength
+	m	()D	a	getRadius
+	m	(D)V	a	setRadius
+	m	(D)V	b	setHalfLength
+c	org/valkyrienskies/core/impl/shadow/IX	org/valkyrienskies/physics_api/CollisionShapeFactory
+	m	(D)Lorg/valkyrienskies/core/impl/shadow/JN;	a	makeSphereShapeReference
+	m	()Lorg/valkyrienskies/core/impl/shadow/IZ;	a	makeCompoundShapeReference
+	m	(DD)Lorg/valkyrienskies/core/impl/shadow/IW;	a	makeCapsuleShapeReference
+	m	(Lorg/joml/Vector3ic;Lorg/joml/Vector3ic;Lorg/joml/primitives/AABBic;Lorg/valkyrienskies/core/impl/shadow/Jw;)Lorg/valkyrienskies/core/impl/shadow/JS;	a	makeVoxelShapeReference
+	m	(DDI)Lorg/valkyrienskies/core/impl/shadow/JT;	a	makeWheelShapeReference
+	m	(Lorg/joml/Vector3dc;)Lorg/valkyrienskies/core/impl/shadow/IV;	a	makeBoxShapeReference
+c	org/valkyrienskies/core/impl/shadow/IY	org/valkyrienskies/physics_api/CollisionShapeReference
+c	org/valkyrienskies/core/impl/shadow/fd$b	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/IZ	org/valkyrienskies/physics_api/CompoundShapeReference
+	m	(ILorg/valkyrienskies/core/impl/shadow/IY;Lorg/valkyrienskies/physics_api/PoseVel;DLorg/joml/Vector3dc;Lorg/valkyrienskies/core/impl/shadow/JB;)Lorg/valkyrienskies/core/impl/shadow/IZ$a;	a	makeNewSegment
+	m	()Ljava/util/Map;	a	getSegments
+	m	(I)Z	a	deleteSegment
+c	org/valkyrienskies/core/impl/shadow/HX$a	org/valkyrienskies/core/impl/shadow/PhysLevelImpl$Companion
+	m	()Lorg/apache/logging/log4j/Logger;	a	getLogger
+c	org/valkyrienskies/core/impl/shadow/Kl$b	
+	m	(Ljava/lang/String;I)V	<init>	
+		p	1	$enum$name	$enum$name
+		p	2	$enum$ordinal	$enum$ordinal
+	m	()[Lorg/valkyrienskies/core/impl/shadow/Kl$b;	a	$values
+c	org/valkyrienskies/core/impl/shadow/jR	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Kl$c	
+	m	()[Lorg/valkyrienskies/core/impl/shadow/Kl$c;	a	$values
+	m	(Ljava/lang/String;I)V	<init>	
+		p	1	$enum$name	$enum$name
+		p	2	$enum$ordinal	$enum$ordinal
+c	org/valkyrienskies/core/impl/shadow/jS	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Kl$d	
+	f	F	c	driveForceLimit
+	f	F	b	driveDamping
+	f	F	a	driveStiffness
+	f	Z	d	isAcceleration
+	m	()F	e	getDriveDamping
+	m	(FFFZ)Lorg/valkyrienskies/core/impl/shadow/Kl$d;	a	copy
+	m	()F	f	getDriveForceLimit
+	m	()F	g	getDriveStiffness
+	m	()F	a	component3
+	m	()F	b	component2
+	m	()F	c	component1
+	m	(Lorg/valkyrienskies/core/impl/shadow/Kl$d;FFFZI)Lorg/valkyrienskies/core/impl/shadow/Kl$d;	a$default	copy$default
+	m	()Z	h	isAcceleration
+	m	()Z	d	component4
+c	org/valkyrienskies/core/impl/shadow/jT	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Kl$e	
+	m	(Ljava/lang/String;I)V	<init>	
+		p	1	$enum$name	$enum$name
+		p	2	$enum$ordinal	$enum$ordinal
+	m	()[Lorg/valkyrienskies/core/impl/shadow/Kl$e;	a	$values
+c	org/valkyrienskies/core/impl/shadow/Kl$f	
+	f	Lorg/valkyrienskies/core/impl/shadow/JI;	a	pose
+	f	Z	b	autoWake
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	a	component1
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	c	getPose
+	m	(Lorg/valkyrienskies/core/impl/shadow/Kl$f;Lorg/valkyrienskies/core/impl/shadow/JI;ZI)Lorg/valkyrienskies/core/impl/shadow/Kl$f;	a$default	copy$default
+	m	()Z	b	component2
+	m	(Lorg/valkyrienskies/core/impl/shadow/JI;Z)Lorg/valkyrienskies/core/impl/shadow/Kl$f;	a	copy
+	m	()Z	d	getAutoWake
+c	org/valkyrienskies/core/impl/shadow/Ku$a	
+	f	F	c	rackLength
+	f	I	b	pinionTeeth
+	f	I	a	rackTeeth
+	m	(IIF)V	<init>	
+		p	1	rackTeeth	rackTeeth
+		p	2	pinionTeeth	pinionTeeth
+		p	3	rackLength	rackLength
+c	org/valkyrienskies/core/impl/shadow/zZ	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/jK	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/HG$b	org/valkyrienskies/core/impl/shadow/PhysicState$Companion
+	m	()Lorg/apache/logging/log4j/Logger;	c	getLogger
+c	org/valkyrienskies/core/impl/shadow/jL	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/internal/world/VsiPhysLevel	
+	m	(I)Z	removeJoint	
+		p	1	removeJoint	removeJoint
+c	org/valkyrienskies/core/impl/shadow/JJ$a	
+	f	Lorg/valkyrienskies/core/impl/shadow/JJ$a;	a	$$INSTANCE
+	m	(Lorg/valkyrienskies/core/impl/shadow/JJ$a;Lorg/valkyrienskies/core/impl/shadow/JJ;Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;Lorg/joml/Vector3d;I)Lorg/joml/Vector3d;	a	computeEndPos$default
+	m	(Lorg/valkyrienskies/core/impl/shadow/JJ;Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;Lorg/joml/Vector3d;)Lorg/joml/Vector3d;	a	computeEndPos
+c	org/valkyrienskies/core/impl/shadow/FD$a	org/valkyrienskies/core/impl/shadow/Networking$Companion
+	f	[Lkotlin/reflect/KProperty;	a	KProprities
+	m	()Lorg/apache/logging/log4j/Logger;	a	getLogger
+c	org/valkyrienskies/core/impl/shadow/jB	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/jC	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/iU	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/iW	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/HX	org/valkyrienskies/core/impl/shadow/PhysLevelImpl
+	f	Lorg/apache/logging/log4j/Logger;	q	logger
+	f	Lorg/valkyrienskies/core/impl/shadow/EG;	k	serverShipWorld
+	f	Lorg/valkyrienskies/core/impl/shadow/HG;	i	physicState
+	f	Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;	c	shipIdToDisableCollisionSet
+	f	Lkotlin/jvm/functions/Function0;	h	idTophysShipGetter
+	f	Lkotlin/jvm/functions/Function1;	m	physBodyGetter
+	f	Ljava/util/HashSet;	d	removedHashSet
+	f	Lorg/valkyrienskies/core/impl/shadow/HX$a;	f	Companion
+	f	Lorg/valkyrienskies/core/impl/shadow/JH;	b	physicEngine
+	f	Lkotlin/jvm/functions/Function1;	l	physShipGetter
+	f	Ljava/lang/String;	g	dimId
+	f	Ljava/util/Map;	o	JointIdToJointMap
+	f	Ljava/util/Map;	p	shipIdTotJointIdSet
+	f	Ljava/util/Set;	n	disableCollisionPair
+	m	(ILorg/valkyrienskies/core/internal/joints/VSJoint;)Z	a	restoreJoint
+	m	(Ljava/lang/String;Lorg/valkyrienskies/core/impl/shadow/JH;Lkotlin/jvm/functions/Function0;Lorg/valkyrienskies/core/impl/shadow/HG;Lorg/valkyrienskies/core/impl/shadow/Ex;Lorg/valkyrienskies/core/impl/shadow/EG;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)V	<init>	
+		p	1	dimId	dimId
+		p	2	physicEngine	physicEngine
+		p	3	idTophysShipGetter	idTophysShipGetter
+		p	4	physState	physState
+		p	7	physShipGetter	physShipGetter
+		p	8	physBodyGetter	physBodyGetter
+	m	(Lorg/valkyrienskies/core/internal/joints/VSJoint;)Z	a	validateJoint
+	m	(Lorg/valkyrienskies/core/internal/joints/VSJointPose;)Z	a	validateJointPose
+		p	1	validatePosition	validatePosition
+	m	(Lorg/joml/Vector3dc;)Z	a	validatePos
+	m	(J)Lorg/valkyrienskies/core/impl/game/bodies/PhysVsBodyImpl;	b	getPhyBodyByIs
+	m	(Ljava/lang/Iterable;)Ljava/util/Set;	a	iteratableToSet
+	m	(Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;D[I)Lorg/valkyrienskies/core/impl/shadow/JK;	b	rayTraceWithVel
+	m	(Lorg/valkyrienskies/core/impl/shadow/JL;)Lorg/valkyrienskies/core/api/physics/ShapeCastResult;	a	createShapeCastResult
+		p	1	castResult	castResult
+	m	(Lorg/valkyrienskies/core/internal/joints/VSJoint;Ljava/lang/String;)Z	a	canCreateJoint
+	m	(ILorg/valkyrienskies/core/internal/joints/VSJoint;Lorg/valkyrienskies/core/api/events/JointSerializedEvent$Operation;)V	b	postJointSerializedEvent
+c	org/valkyrienskies/core/impl/shadow/HY	org/valkyrienskies/core/impl/shadow/IPhysicThreadChecker
+c	org/valkyrienskies/core/impl/shadow/iZ	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/iM	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/iN	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Jk$a	
+	m	(Lkotlin/jvm/internal/DefaultConstructorMarker;)V	<init>	
+		p	1	$constructor_marker	$constructor_marker
+c	org/valkyrienskies/core/impl/shadow/HR	org/valkyrienskies/core/impl/shadow/PipelineImpl
+c	org/valkyrienskies/core/impl/shadow/Jy$a_	
+	f	I	b	DISPLACEMENT_AIR_BLOCK_STATE_ID
+	f	Lorg/valkyrienskies/core/impl/shadow/Jy$a_;	a	$$INSTANCE
+c	org/valkyrienskies/core/impl/shadow/fW$b	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/program/VSCoreImpl	
+	f	Lorg/valkyrienskies/core/impl/shadow/DT;	$$delegate_0	commandHandlerDelegate
+c	org/valkyrienskies/core/impl/shadow/EF$a_	org/valkyrienskies/core/impl/shadow/ship/server/LoadedServerShipImpl$Companion
+c	org/valkyrienskies/mod/forge/mixinducks/mod_compat/create/CWMergeEntry	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/jn$d	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/KV$a	
+	m	(Lorg/joml/Vector3ic;)Lorg/valkyrienskies/core/impl/shadow/KV;	a	createDenseVoxelShapeUpdate
+c	org/valkyrienskies/physics_api/FluidBodyCheckpoint	
+	f	[B	a	data
+	f	[I	c	fluidIds
+	f	[I	b	destinationBodyIds
+	m	()[B	a	getData
+	m	()[I	b	getDestinationBodyIds
+	m	()[I	c	getFluidIds
+c	org/valkyrienskies/core/impl/shadow/ni	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Ap$a	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/mod/util/AdvancedBlockWalker$BlockWalkerWithShip	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/internal/VsiCore	
+	m	(Z)V	setClientUsesUDP	
+		p	1	value	value
+c	org/valkyrienskies/core/impl/shadow/Lk	
+	m	([D)I	b	writeSegmentLiquidCollisionRegions
+	m	([D)I	a	writeLiquidCollisionRegions
+	m	(Z)V	c	setCollectLiquidCollisionRegions
+	m	()I	w	liquidCollisionRegionCount
+	m	()Z	x	hasCompleteLiquidCollisionRegions
+c	org/valkyrienskies/core/impl/shadow/La	org/valkyrienskies/physics_api/voxel/updates/VoxelShapeUpdateIterator
+	m	(Lorg/valkyrienskies/core/impl/shadow/KX;Lkotlin/jvm/functions/Function4;)V	a	forEachVoxel
+c	org/valkyrienskies/core/impl/shadow/Lb	org/valkyrienskies/physics_api/voxel/updates/VoxelShapeUpdateType
+	m	(Ljava/lang/String;I)V	<init>	
+		p	1	$enum$name	$enum$name
+		p	2	$enum$ordinal	$enum$ordinal
+	m	()[Lorg/valkyrienskies/core/impl/shadow/Lb;	a	$values
+c	org/valkyrienskies/core/impl/shadow/Kw	org/valkyrienskies/physics_api/joints/SphericalJoint
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	b	getLocalFrame0
+	m	()Ljava/lang/Integer;	c	getPhysicsBodyId1
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	d	getLocalFrame1
+	m	()Ljava/lang/Integer;	a	getPhysicsBodyId0
+	m	()Lorg/valkyrienskies/core/impl/shadow/Ks;	e	getBreakForceTorque
+	m	()D	o	getCompliance
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kr;	p	getConstraintType
+c	org/valkyrienskies/core/impl/shadow/Kx	org/valkyrienskies/physics_api/joints/SpringJoint
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	b	getLocalFrame0
+	m	()Ljava/lang/Integer;	c	getPhysicsBodyId1
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	d	getLocalFrame1
+	m	()Ljava/lang/Integer;	a	getPhysicsBodyId0
+	m	()Lorg/valkyrienskies/core/impl/shadow/Ks;	e	getBreakForceTorque
+	m	()D	o	getCompliance
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kr;	p	getConstraintType
+c	org/valkyrienskies/core/impl/shadow/Ky	org/valkyrienskies/physics_api/simevents/CollisionEventInfo
+	m	()Lorg/joml/Vector3dc;	e	component5
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kz;	a	component1
+	m	()Lorg/joml/Vector3dc;	b	component2
+	m	()Lorg/joml/Vector3dc;	c	component3
+	m	()F	d	component4
+c	org/valkyrienskies/core/impl/shadow/Kz	org/valkyrienskies/physics_api/simevents/CollisionEventType
+	m	()[Lorg/valkyrienskies/core/impl/shadow/Kz;	a	$values
+	m	(Ljava/lang/String;I)V	<init>	
+		p	1	$enum$name	$enum$name
+		p	2	$enum$ordinal	$enum$ordinal
+c	org/valkyrienskies/core/impl/game/bodies/PhysVsBodyImpl	
+	f	Lorg/valkyrienskies/core/api/bodies/properties/BodyPose;	_kinematicTarget	kinematicTarget
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;)V	setPrevTickKinematics	
+		p	1	value	value
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyInertia;)V	setInertiaData	
+		p	1	value	value
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;)V	setKinematics	
+		p	1	value	value
+	m	(Ljava/lang/String;)V	setDimension	
+		p	1	value	value
+	m	(I)V	setLastTeleportId$impl	
+		p	1	value	value
+	m	(Ljava/util/List;)V	setPhysicsListeners$impl	
+		p	1	value	value
+	m	(Lorg/joml/primitives/AABBi;)V	setLastSetDefinedAABB$impl	
+		p	1	value	value
+	m	(Ljava/lang/Boolean;)V	setLastSetVoxelTerrainFullyLoaded$impl	
+		p	1	value	value
+c	org/valkyrienskies/core/impl/shadow/Ko	org/valkyrienskies/physics_api/joints/GearJoint
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	b	getLocalFrame0
+	m	()Ljava/lang/Integer;	c	getPhysicsBodyId1
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	d	getLocalFrame1
+	m	()Ljava/lang/Integer;	a	getPhysicsBodyId0
+	m	()Lorg/valkyrienskies/core/impl/shadow/Ks;	e	getBreakForceTorque
+	m	()D	o	getCompliance
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kr;	p	getConstraintType
+c	org/valkyrienskies/core/impl/shadow/Kp	org/valkyrienskies/physics_api/joints/JointAndId
+	f	I	a	jointId
+	f	Lorg/valkyrienskies/core/impl/shadow/Kq;	b	jointData
+	m	(ILorg/valkyrienskies/core/impl/shadow/Kq;)V	<init>	
+		p	1	jointId	jointId
+		p	2	jointData	jointData
+c	org/valkyrienskies/core/impl/shadow/Kq	org/valkyrienskies/physics_api/joints/JointData
+	f	Lorg/valkyrienskies/core/impl/shadow/Kq$a;	a	Companion
+	f	D	k	COMPLIANCE_DEFAULT
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	b	getLocalFrame0
+	m	()Ljava/lang/Integer;	c	getPhysicsBodyId1
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	d	getLocalFrame1
+	m	()Ljava/lang/Integer;	a	getPhysicsBodyId0
+	m	()Lorg/valkyrienskies/core/impl/shadow/Ks;	e	getBreakForceTorque
+	m	()D	o	getCompliance
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kr;	p	getConstraintType
+c	org/valkyrienskies/core/internal/ships/VsiShip	
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyTransform;)V	setFromTransform	
+		p	1	bodyTransform	bodyTransform
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;)V	unsafeSetKinematics	
+		p	1	bodyKinematics	bodyKinematics
+c	org/valkyrienskies/core/impl/shadow/Kr	org/valkyrienskies/physics_api/joints/JointType
+	m	(Ljava/lang/String;I)V	<init>	
+		p	1	$enum$name	$enum$name
+		p	2	$enum$ordinal	$enum$ordinal
+	m	()[Lorg/valkyrienskies/core/impl/shadow/Kr;	a	$values
+c	org/valkyrienskies/core/impl/shadow/Ks	org/valkyrienskies/physics_api/joints/MaxForceTorque
+	f	F	b	maxTorque
+	f	F	a	maxForce
+	m	(FF)V	<init>	
+		p	1	maxForce	maxForce
+		p	2	maxTorque	maxTorque
+c	org/valkyrienskies/core/impl/shadow/Kt	org/valkyrienskies/physics_api/joints/PrismaticJoint
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	b	getLocalFrame0
+	m	()Ljava/lang/Integer;	c	getPhysicsBodyId1
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	d	getLocalFrame1
+	m	()Ljava/lang/Integer;	a	getPhysicsBodyId0
+	m	()Lorg/valkyrienskies/core/impl/shadow/Ks;	e	getBreakForceTorque
+	m	()D	o	getCompliance
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kr;	p	getConstraintType
+c	org/valkyrienskies/core/impl/shadow/Ku	org/valkyrienskies/physics_api/joints/RackAndPinionJoint
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	b	getLocalFrame0
+	m	()Ljava/lang/Integer;	c	getPhysicsBodyId1
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	d	getLocalFrame1
+	m	()Ljava/lang/Integer;	a	getPhysicsBodyId0
+	m	()Lorg/valkyrienskies/core/impl/shadow/Ks;	e	getBreakForceTorque
+	m	()D	o	getCompliance
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kr;	p	getConstraintType
+c	org/valkyrienskies/core/impl/shadow/Kv	org/valkyrienskies/physics_api/joints/RevoluteJoint
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	b	getLocalFrame0
+	m	()Ljava/lang/Integer;	c	getPhysicsBodyId1
+	m	()Lorg/valkyrienskies/core/impl/shadow/JI;	d	getLocalFrame1
+	m	()Ljava/lang/Integer;	a	getPhysicsBodyId0
+	m	()Lorg/valkyrienskies/core/impl/shadow/Ks;	e	getBreakForceTorque
+	m	()D	o	getCompliance
+	m	()Lorg/valkyrienskies/core/impl/shadow/Kr;	p	getConstraintType
+c	org/valkyrienskies/core/impl/shadow/dg	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/nm$a	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/game/ships/ShipData	
+	m	(Z)V	setStatic	
+		p	1	b	b
+c	org/valkyrienskies/core/impl/shadow/tl	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/CP	org/valkyrienskies/core/impl/shadow/BlockStateRegistry
+	f	Z	i	frozen
+c	org/valkyrienskies/core/impl/shadow/Kq$a	
+	f	D	b	COMPLIANCE_DEFAULT
+	f	Lorg/valkyrienskies/core/impl/shadow/Kq$a;	a	$$INSTANCE
+c	org/valkyrienskies/core/impl/shadow/CA	
+	m	(Ljava/lang/Class;)Ljava/lang/Object;	removeAttachment	
+		p	1	attachementClass	attachementClass
+	m	(Ljava/lang/Class;)Ljava/lang/Object;	getAttachment	
+		p	1	attachementClass	attachementClass
+c	org/valkyrienskies/core/impl/shadow/su	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/internal/ships/VsiPhysShip	
+	m	(Lorg/valkyrienskies/core/api/ships/properties/PhysPose;)V	setKinematicTarget	
+		p	1	value	value
+c	org/valkyrienskies/core/impl/shadow/CF	org/valkyrienskies/core/impl/shadow/AttachmentBuilder
+	f	Ljava/lang/String;	b	key
+	f	Lorg/valkyrienskies/core/api/attachment/AttachmentSerializer;	c	serializer
+	f	Ljava/lang/Class;	a	atachementClass
+	m	(Ljava/lang/Class;)V	<init>	
+		p	1	atachementClass	atachementClass
+	m	(Ljava/lang/String;)V	setKey	
+		p	1	key	key
+c	org/valkyrienskies/core/impl/shadow/sv	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/JX$a	
+	f	D	c	collisionShapeScaling
+	f	Lorg/valkyrienskies/core/impl/shadow/JB;	e	nextPoseVelFunction
+	f	Lorg/valkyrienskies/core/impl/shadow/IY;	a	collisionShape
+	f	Lorg/joml/Vector3dc;	d	collisionShapeOffset
+	f	Lorg/valkyrienskies/physics_api/PoseVel;	b	poseVel
+	m	()Lorg/valkyrienskies/core/impl/shadow/IY;	a	getCollisionShape
+	m	(Lorg/valkyrienskies/core/impl/shadow/JX$a;Lorg/valkyrienskies/core/impl/shadow/IY;Lorg/valkyrienskies/physics_api/PoseVel;DLorg/joml/Vector3dc;Lorg/valkyrienskies/core/impl/shadow/JB;I)Lorg/valkyrienskies/core/impl/shadow/JX$a;	a	copy$default
+	m	(Lorg/valkyrienskies/physics_api/PoseVel;)V	a	setPoseVel
+	m	()Lorg/valkyrienskies/physics_api/PoseVel;	b	getPoseVel
+	m	(Lorg/valkyrienskies/core/impl/shadow/IY;Lorg/valkyrienskies/physics_api/PoseVel;DLorg/joml/Vector3dc;Lorg/valkyrienskies/core/impl/shadow/JB;)Lorg/valkyrienskies/core/impl/shadow/JX$a;	a	copy
+	m	()Lorg/joml/Vector3dc;	d	getCollisionShapeOffset
+	m	(D)V	a	setCollisionShapeScaling
+	m	(Lorg/joml/Vector3dc;)V	a	setCollisionShapeOffset
+	m	()Lorg/joml/Vector3dc;	i	component4
+	m	()D	h	component3
+	m	(Lorg/valkyrienskies/core/impl/shadow/IY;)V	a	setCollisionShape
+	m	()Lorg/valkyrienskies/core/impl/shadow/JB;	j	component5
+	m	()D	c	getCollisionShapeScaling
+	m	()Lorg/valkyrienskies/core/impl/shadow/JB;	e	getNextPoseVelFunction
+	m	(Lorg/valkyrienskies/core/impl/shadow/IY;Lorg/valkyrienskies/physics_api/PoseVel;DLorg/joml/Vector3dc;Lorg/valkyrienskies/core/impl/shadow/JB;)V	<init>	
+		p	1	collisionShape	collisionShape
+		p	2	poseVel	poseVel
+		p	3	collisionShapeScaling	collisionShapeScaling
+		p	5	collisionShapeOffset	collisionShapeOffset
+		p	6	nextPoseVelFunction	nextPoseVelFunction
+	m	()Lorg/valkyrienskies/physics_api/PoseVel;	g	component2
+	m	(Lorg/valkyrienskies/core/impl/shadow/JB;)V	a	setNextPoseVelFunction
+	m	()Lorg/valkyrienskies/core/impl/shadow/IY;	f	component1
+c	org/valkyrienskies/core/impl/shadow/Aw	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Ay	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Az	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/An	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Ar	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/tE	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/BU	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/KI$a	
+	m	(Lkotlin/jvm/internal/DefaultConstructorMarker;)V	<init>	
+		p	1	$constructor_marker	$constructor_marker
+	m	(Ljava/lang/Iterable;)Lorg/valkyrienskies/core/impl/shadow/KI;	a	fromBoxes
+	m	([J)Lorg/valkyrienskies/core/impl/shadow/KI;	a	fromSolidMask
+c	org/valkyrienskies/core/impl/shadow/gr$h	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Jw$a	
+	f	Lorg/valkyrienskies/core/impl/shadow/Jw$a;	a	$$INSTANCE
+c	org/valkyrienskies/core/impl/shadow/fP$b	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/gr$c	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/fP$a	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/am	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/AN	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/AO	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/aq	org/valkyrienskies/core/impl/shadow/OperationEnum
+	f	Ljava/util/Map;	OPS	value
+	m	(Ljava/lang/String;ILjava/lang/String;)V	<init>	
+		p	3	newRfcName	newRfcName
+	m	(Ljava/lang/String;)Lorg/valkyrienskies/core/impl/shadow/aq;	a	getFromName
+	m	()Ljava/util/Map;	b	toMap
+c	org/valkyrienskies/core/internal/world/VsiShipWorld	
+	m	(Ljava/lang/String;Ljava/util/List;)V	addTerrainUpdates	
+		p	1	dimId	dimId
+		p	2	terrainUpdates	terrainUpdates
+	m	(Ljava/lang/String;)V	removeDimension	
+		p	1	string	string
+	m	(IIILjava/lang/String;Lorg/valkyrienskies/core/internal/world/chunks/VsiBlockType;Lorg/valkyrienskies/core/internal/world/chunks/VsiBlockType;DD)V	onSetBlock	
+		p	1	posX	posX
+		p	2	posY	posY
+		p	3	posZ	posZ
+		p	4	dimId	dimId
+		p	5	oldBlockType	oldBlockType
+		p	6	newBlockType	newBlockType
+		p	7	oldMass	oldMass
+		p	9	newMass	newMass
+	m	(Ljava/lang/String;IIILorg/valkyrienskies/core/internal/world/chunks/VsiTerrainUpdate;)V	forceUpdateConnectivityChunk	
+		p	1	dimId	dimId
+		p	2	chunkX	chunkX
+		p	3	chunkY	chunkY
+		p	4	chunkZ	chunkZ
+		p	5	update	update
+	m	(Ljava/lang/String;Lorg/joml/Vector3dc;Ljava/lang/Double;Ljava/lang/Double;)V	updateDimension	
+		p	1	o	o
+		p	2	vector3dc	vector3dc
+		p	3	double3	double3
+		p	4	double4	double4
+	m	(Ljava/lang/String;Lorg/valkyrienskies/core/api/world/LevelYRange;Lorg/joml/Vector3dc;DD)V	addDimension	
+		p	1	string	string
+		p	2	levelYRange	levelYRange
+		p	3	vector3dc	vector3dc
+		p	4	double4	double4
+		p	6	double5	double5
+c	org/valkyrienskies/core/impl/shadow/AS	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/jf$b	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/kG$a	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/fy$a	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/game/ships/ShipObjectClientWorld	
+	m	(Ljava/lang/String;Ljava/util/List;)V	addTerrainUpdates	
+		p	1	dimId	dimId
+	m	(Ljava/lang/String;)V	removeDimension	
+		p	1	string	string
+	m	(IIILjava/lang/String;Lorg/valkyrienskies/core/internal/world/chunks/VsiBlockType;Lorg/valkyrienskies/core/internal/world/chunks/VsiBlockType;DD)V	onSetBlock	
+		p	7	oldMass	oldMass
+		p	9	newMass	newMass
+		p	4	dimId	dimId
+	m	(Ljava/lang/String;IIILorg/valkyrienskies/core/internal/world/chunks/VsiTerrainUpdate;)V	forceUpdateConnectivityChunk	
+		p	1	dimId	dimId
+	m	(Ljava/lang/String;Lorg/joml/Vector3dc;Ljava/lang/Double;Ljava/lang/Double;)V	updateDimension	
+		p	3	double3	double3
+		p	2	vector3dc	vector3dc
+		p	4	double4	double4
+		p	1	o	o
+	m	(Ljava/lang/String;Lorg/valkyrienskies/core/api/world/LevelYRange;Lorg/joml/Vector3dc;DD)V	addDimension	
+		p	4	double4	double4
+		p	3	vector3dc	vector3dc
+		p	1	string	string
+		p	2	levelYRange	levelYRange
+		p	6	double5	double5
+c	org/valkyrienskies/core/impl/shadow/JF$a	
+	f	Lorg/valkyrienskies/core/impl/shadow/JH;	a	world
+	f	Lorg/joml/Vector3dc;	b	gravity
+	m	()Lorg/valkyrienskies/core/impl/shadow/JH;	c	getWorld
+	m	()Lorg/joml/Vector3dc;	b	component2
+	m	()Lorg/joml/Vector3dc;	d	getGravity
+	m	()Lorg/valkyrienskies/core/impl/shadow/JH;	a	component1
+	m	(Lorg/valkyrienskies/core/impl/shadow/JF$a;Lorg/valkyrienskies/core/impl/shadow/JH;Lorg/joml/Vector3dc;I)Lorg/valkyrienskies/core/impl/shadow/JF$a;	a	copy$default
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;Lorg/joml/Vector3dc;)Lorg/valkyrienskies/core/impl/shadow/JF$a;	a	copy
+c	org/valkyrienskies/core/impl/shadow/KP$a	
+	m	(BBBBBB)Lorg/valkyrienskies/core/impl/shadow/KP;	a	createVSBoundingBox
+	m	(I)Lorg/valkyrienskies/core/impl/shadow/KP;	a	createVSBoundingBoxFromData
+	m	()Lorg/valkyrienskies/core/impl/shadow/KP;	b	createFullVSBoundingBox
+	m	()Lorg/valkyrienskies/core/impl/shadow/KP;	a	createEmptyVSBoundingBox
+c	org/valkyrienskies/core/impl/shadow/iF	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/iG	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/api/ServerShipInternal	
+	m	(IIIZ)V	updateShipAABBGenerator	
+		p	1	posX	posX
+		p	2	posY	posY
+		p	3	posZ	posZ
+		p	4	set	set
+	m	(II)V	onLoadChunk	
+		p	1	chunkX	chunkX
+		p	2	chunkZ	chunkZ
+	m	(II)V	onUnloadChunk	
+		p	1	chunkX	chunkX
+		p	2	chunkZ	chunkZ
+c	org/valkyrienskies/core/impl/shadow/HG	org/valkyrienskies/core/impl/shadow/PhysicState
+	f	Lorg/valkyrienskies/core/impl/shadow/DO;	S	blockTypeReg
+	f	Ljava/util/Map;	d	dimidToPhysLevel
+	f	Ljava/util/Map;	h	mapDimidToMapIdToPhysicBody
+	f	Lorg/valkyrienskies/core/impl/shadow/EG;	a	getWorld
+	f	Ljava/util/Map;	i	mapDimidToMapIdToPhysicShip
+	f	Lorg/joml/Vector3dc;	aM	defaultGravity
+	f	Lorg/valkyrienskies/core/impl/shadow/HG$b;	b	companion
+	f	Lorg/valkyrienskies/core/impl/shadow/HY;	T	physicThreadChecker
+	f	Lorg/valkyrienskies/physics_api_krunch/KrunchNativePhysicsThreadPoolReference;	I	krunchThreadMem
+	m	()Lorg/valkyrienskies/core/impl/program/VSCoreInternal;	a	getVSCore
+	m	(Ljava/lang/String;)Z	c	
+		p	1	dimId	dimId
+	m	()Ljava/util/Map;	b	mapDimidToMapIdToPhysicBody
+	m	()V	aa	whoNeedThreadSafetyAnyway
+	m	()Ljava/util/Map;	c	mapDimidToMapIdToPhysicShip
+c	org/valkyrienskies/core/impl/shadow/iH	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Gg	org/valkyrienskies/core/impl/shadow/DisabledCollisionPair
+	f	Lorg/valkyrienskies/core/impl/shadow/Gg$a;	a	companion
+c	org/valkyrienskies/core/impl/shadow/JH$DefaultImpls	org/valkyrienskies/physics_api/PhysicsWorldReference$DefaultImpls
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;I[I)Z	a	clearRetainedFluid
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;)Ljava/util/List;	l	getFractureEvents
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;IJJLorg/joml/Vector3ic;[ID[D)V	a	absorbShallowFluid
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;)Z	n	pollFluidInputs
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;IDLorg/joml/Vector3dc;Lorg/joml/Vector3dc;DLorg/joml/Vector3dc;Ljava/util/List;Lorg/joml/Vector3dc;Lorg/valkyrienskies/core/impl/shadow/Jl;[D)V	a	interceptFluidParcel
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;)J	e	getLastCapturedFluidInputSequence
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;)J	f	getCompletedFluidInputSequence
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;IDLorg/joml/Vector3dc;Lorg/joml/Vector3dc;DLorg/joml/Vector3dc;Ljava/util/List;[D)V	a	interceptFluidParcel
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;[BLjava/util/Map;Ljava/util/Map;Ljava/util/Map;)V	a	restoreFluidWorldCheckpoint
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;Lorg/joml/Vector3dc;DLorg/joml/Vector3dc;D[I)Lorg/valkyrienskies/core/impl/shadow/JL;	a	sweepSphere
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;IJJLorg/joml/Vector3ic;[IIID[D)V	a	absorbFluid
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;Lorg/joml/Vector3dc;D)V	b	prepareRestoredPhysicsTick
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;IJJLorg/joml/Vector3ic;[I[D)V	a	absorbSolidifyingFluid
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;)Z	d	getSupportsFluidSourcePublications
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;Lorg/valkyrienskies/core/impl/shadow/Kp;ZILjava/lang/Object;)Z	a$default	addConstraint$default
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;Lorg/joml/Vector3dc;Lorg/joml/Quaterniondc;Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;D[I)Lorg/valkyrienskies/core/impl/shadow/JL;	a	sweepBox
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;[BLjava/util/Map;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;)V	a	restorePhysicsTickCheckpoint
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;)Lorg/valkyrienskies/physics_api/FluidWorldCheckpoint;	f	capturePhysicsTickCheckpoint
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;J)Lorg/valkyrienskies/physics_api/PhysicsGeometryCheckpoint;	a	capturePhysicsGeometryCheckpoint
+	m	(Lorg/valkyrienskies/core/impl/shadow/JH;)Lorg/valkyrienskies/physics_api/FluidWorldCheckpoint;	e	captureFluidWorldCheckpoint
+c	org/valkyrienskies/core/impl/shadow/iK	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Fz	org/valkyrienskies/core/impl/shadow/Hooks
+c	org/valkyrienskies/core/impl/shadow/a	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/gz	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/gl	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/physics_api/PoseVel$Companion	org/valkyrienskies/physics_api/PoseVel$Comanion
+c	org/valkyrienskies/core/impl/shadow/h	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/HG$j	org/valkyrienskies/core/impl/shadow/PhysicState$j
+c	org/valkyrienskies/core/impl/shadow/gr	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Kl$g	
+	f	Z	c	autoWake
+	f	Lorg/joml/Vector3fc;	a	linear
+	f	Lorg/joml/Vector3fc;	b	angular
+	m	()Lorg/joml/Vector3fc;	d	getLinear
+	m	()Lorg/joml/Vector3fc;	e	getAngular
+	m	()Z	f	getAutoWake
+	m	()Lorg/joml/Vector3fc;	b	component1
+	m	()Lorg/joml/Vector3fc;	a	component2
+	m	()Z	c	component3
+	m	(Lorg/valkyrienskies/core/impl/shadow/Kl$g;Lorg/joml/Vector3fc;Lorg/joml/Vector3fc;ZI)Lorg/valkyrienskies/core/impl/shadow/Kl$g;	a$default	copy$default
+	m	(Lorg/joml/Vector3fc;Lorg/joml/Vector3fc;Z)Lorg/valkyrienskies/core/impl/shadow/Kl$g;	a	copy
+c	org/valkyrienskies/core/impl/shadow/gd	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Kl$h	
+	f	I	b	hinge1
+	f	I	a	hinge0
+	m	(II)V	<init>	
+		p	1	hinge0	hinge0
+		p	2	hinge1	hinge1
+c	org/valkyrienskies/core/impl/shadow/gf	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Kl$j	
+	f	F	d	zLimitAngleMax
+	f	F	c	zLimitAngleMin
+	f	F	b	yLimitAngleMax
+	f	F	a	yLimitAngleMin
+	f	Ljava/lang/Float;	h	damping
+	f	Ljava/lang/Float;	e	restitution
+	f	Ljava/lang/Float;	g	stiffness
+	f	Ljava/lang/Float;	f	bounceThreshold
+	m	()Ljava/lang/Float;	h	component8
+	m	()Ljava/lang/Float;	f	component6
+	m	()Ljava/lang/Float;	g	component7
+	m	()Ljava/lang/Float;	m	getBounceThreshold
+	m	()F	a	component4
+	m	()F	b	component3
+	m	()F	c	component2
+	m	()F	d	component1
+	m	(FFFFLjava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;)Lorg/valkyrienskies/core/impl/shadow/Kl$j;	a	copy
+	m	()Ljava/lang/Float;	e	component5
+	m	()F	i	getYLimitAngleMax
+	m	()F	j	getYLimitAngleMin
+	m	()F	k	getZLimitAngleMin
+	m	()F	l	getZLimitAngleMax
+	m	(Lorg/valkyrienskies/core/impl/shadow/Kl$j;FFFFLjava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;I)Lorg/valkyrienskies/core/impl/shadow/Kl$j;	a$default	copy$default
+	m	()Ljava/lang/Float;	p	getStiffness
+	m	()Ljava/lang/Float;	o	getRestitution
+	m	()Ljava/lang/Float;	n	getDamping
+c	org/valkyrienskies/physics_api/PhysicsGeometryCheckpoint	
+	f	[B	a	data
+	f	[I	c	blockStateIds
+	f	[I	b	bodyIds
+	m	()[B	a	getData
+	m	()[I	b	getBodyIds
+	m	()[I	c	getBlockStateIds
+c	org/valkyrienskies/core/impl/shadow/Ez	org/valkyrienskies/core/impl/shadow/InertiaDataImpl
+c	org/valkyrienskies/core/impl/shadow/gb	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Er	org/valkyrienskies/core/impl/shadow/ship/client/DefaultClientShipTranformProvider
+c	org/valkyrienskies/core/impl/shadow/FS	org/valkyrienskies/core/impl/shadow/Serializable
+	m	(Ljava/lang/Object;Lio/netty/buffer/ByteBuf;)Lcom/fasterxml/jackson/databind/JsonNode;	a	FromByteBuff
+		p	2	byteBuf	byteBuf
+	m	(Ljava/lang/Object;Ljava/lang/Object;Lio/netty/buffer/ByteBuf;)Lio/netty/buffer/ByteBuf;	a	toByteBuff
+		p	3	byteBuf	byteBuf
+c	org/valkyrienskies/core/impl/api_impl/config/ConfigFracturingMode	
+	m	()[Lorg/valkyrienskies/core/impl/api_impl/config/ConfigFracturingMode;	$values	contains
+c	org/valkyrienskies/core/impl/shadow/Es	
+	m	(Ljava/lang/String;Ljava/util/List;)V	addTerrainUpdates	
+		p	1	dimId	dimId
+	m	(Ljava/lang/String;)V	removeDimension	
+		p	1	string	string
+	m	(IIILjava/lang/String;Lorg/valkyrienskies/core/internal/world/chunks/VsiBlockType;Lorg/valkyrienskies/core/internal/world/chunks/VsiBlockType;DD)V	onSetBlock	
+		p	7	oldMass	oldMass
+		p	9	newMass	newMass
+		p	4	dimId	dimId
+	m	(Ljava/lang/String;IIILorg/valkyrienskies/core/internal/world/chunks/VsiTerrainUpdate;)V	forceUpdateConnectivityChunk	
+		p	1	dimId	dimId
+	m	(Ljava/lang/String;Lorg/joml/Vector3dc;Ljava/lang/Double;Ljava/lang/Double;)V	updateDimension	
+		p	3	double3	double3
+		p	2	vector3dc	vector3dc
+		p	4	double4	double4
+		p	1	o	o
+	m	(Ljava/lang/String;Lorg/valkyrienskies/core/api/world/LevelYRange;Lorg/joml/Vector3dc;DD)V	addDimension	
+		p	4	double4	double4
+		p	3	vector3dc	vector3dc
+		p	1	string	string
+		p	2	levelYRange	levelYRange
+		p	6	double5	double5
+c	org/valkyrienskies/core/impl/shadow/Et	
+	m	(Ljava/lang/String;Ljava/util/List;)V	addTerrainUpdates	
+		p	1	dimId	dimId
+	m	(Ljava/lang/String;)V	removeDimension	
+		p	1	string	string
+	m	(IIILjava/lang/String;Lorg/valkyrienskies/core/internal/world/chunks/VsiBlockType;Lorg/valkyrienskies/core/internal/world/chunks/VsiBlockType;DD)V	onSetBlock	
+		p	7	oldMass	oldMass
+		p	9	newMass	newMass
+		p	4	dimId	dimId
+	m	(Ljava/lang/String;IIILorg/valkyrienskies/core/internal/world/chunks/VsiTerrainUpdate;)V	forceUpdateConnectivityChunk	
+		p	1	dimId	dimId
+	m	(Ljava/lang/String;Lorg/joml/Vector3dc;Ljava/lang/Double;Ljava/lang/Double;)V	updateDimension	
+		p	3	double3	double3
+		p	2	vector3dc	vector3dc
+		p	4	double4	double4
+		p	1	o	o
+	m	(Ljava/lang/String;Lorg/valkyrienskies/core/api/world/LevelYRange;Lorg/joml/Vector3dc;DD)V	addDimension	
+		p	4	double4	double4
+		p	3	vector3dc	vector3dc
+		p	1	string	string
+		p	2	levelYRange	levelYRange
+		p	6	double5	double5
+c	org/valkyrienskies/core/impl/shadow/FU	
+	f	Ljava/lang/Object;	c	value
+	m	()Ljava/lang/Object;	b	getValue
+c	org/valkyrienskies/core/impl/shadow/gV	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/FL	
+	f	Lcom/google/common/collect/HashBiMap;	b	ipToPlayerMap
+	f	Ljava/util/HashMap;	d	playerKeyToEncryptionMap
+	f	I	l	failedAttempt
+	m	(Lio/netty/buffer/ByteBuf;Lorg/valkyrienskies/core/internal/world/VsiPlayer;)V	a	sendPacketToPlayer
+	m	(Lorg/valkyrienskies/core/internal/world/VsiPlayer;)V	a	remove
+	m	(Lorg/valkyrienskies/core/internal/world/VsiPlayer;Lorg/valkyrienskies/core/impl/networking/impl/PacketRequestUdp;)Ljava/lang/Long;	a	requestUDP
+		p	1	player	player
+		p	2	packetRequestUdp	packetRequestUdp
+c	org/valkyrienskies/core/impl/shadow/FN	org/valkyrienskies/core/impl/shadow/NetworkManager
+	f	Lorg/valkyrienskies/core/impl/shadow/FD;	a	tcpNetworking
+	f	Lorg/valkyrienskies/core/impl/shadow/FD;	b	udpNetworking
+	f	Z	d	enableUDP
+	m	(Lorg/valkyrienskies/core/impl/shadow/FD;Lorg/valkyrienskies/core/impl/shadow/FD;Lorg/valkyrienskies/core/impl/shadow/FG;Lorg/valkyrienskies/core/impl/networking/simple/SimplePacketNetworking;)V	<init>	
+		p	1	tcpNetworking	tcpNetworking
+c	org/valkyrienskies/core/impl/shadow/FO	org/valkyrienskies/core/impl/shadow/Configurator
+c	org/valkyrienskies/core/impl/shadow/Jq$a	
+	m	(Lkotlin/jvm/internal/DefaultConstructorMarker;)V	<init>	
+		p	1	$constructor_marker	$constructor_marker
+c	org/valkyrienskies/core/impl/shadow/gD	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/FD	org/valkyrienskies/core/impl/shadow/Networking
+	f	Lorg/apache/logging/log4j/Logger;	n	logger
+	f	Lorg/valkyrienskies/core/impl/shadow/FD$a;	a	Companion
+	m	(Ljava/lang/String;)Lorg/valkyrienskies/core/impl/shadow/FF;	a	createPacketType
+c	org/valkyrienskies/core/impl/shadow/gE	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/gF	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/FF	org/valkyrienskies/core/impl/shadow/PacketType
+	f	Lorg/valkyrienskies/core/impl/shadow/FD;	a	channel
+	f	I	b	id
+	f	Ljava/lang/String;	c	name
+	m	(Lorg/valkyrienskies/core/impl/shadow/FD;ILjava/lang/String;)V	<init>	
+		p	2	id	id
+		p	3	name	name
+c	org/valkyrienskies/core/impl/shadow/gG	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/gH	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/gI	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/gJ	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/KZ$a	
+	m	(Lorg/joml/Vector3ic;)Lorg/valkyrienskies/core/impl/shadow/KZ;	a	createSparseVoxelShapeUpdate
+c	org/valkyrienskies/core/impl/shadow/gl$i	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/fV	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/EV	org/valkyrienskies/core/impl/shadow/Module
+c	org/valkyrienskies/core/impl/shadow/fW	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/EI	
+	m	(IIILjava/lang/String;Lorg/valkyrienskies/core/internal/world/chunks/VsiBlockType;Lorg/valkyrienskies/core/internal/world/chunks/VsiBlockType;DD)V	onSetBlock	
+		p	7	oldMass	oldMass
+		p	9	newMass	newMass
+		p	4	dimId	dimId
+c	org/valkyrienskies/core/impl/shadow/EK	org/valkyrienskies/core/impl/shadow/wing/WingGroup
+	f	Lorg/valkyrienskies/core/util/datastructures/BlockPos2ObjectOpenHashMap;	a	BlockPosToWing
+	f	Z	d	enable
+	f	Ljava/util/List;	b	postionedWingList
+	f	Lorg/joml/Matrix4dc;	c	tranform
+	m	()Lorg/joml/Matrix4dc;	a	getTranform
+	m	(Lorg/joml/Matrix4dc;)V	a	setTransform
+		p	1	newTransform	newTransform
+	m	(III)Lorg/valkyrienskies/core/api/ships/Wing;	a	getFromBlock
+		p	1	posX	posX
+		p	2	posY	posY
+		p	3	posZ	posZ
+	m	(IIILorg/valkyrienskies/core/api/ships/Wing;Z)Z	a	addOrRemoveWing
+		p	1	posX	posX
+		p	2	posY	posY
+		p	3	posZ	posZ
+		p	4	wing	wing
+		p	5	postionWing	postionWing
+	m	()Lorg/valkyrienskies/core/api/ships/WingGroupChanges;	d	getChange
+	m	(Ljava/lang/Integer;)V	a	disable
+	m	(Lorg/valkyrienskies/core/api/ships/WingGroupChanges;)V	a	update
+		p	1	wingGroupChanges	wingGroupChanges
+c	org/valkyrienskies/core/impl/shadow/ek	org/valkyrienskies/core/impl/shadow/Factory
+c	org/valkyrienskies/core/impl/shadow/EL	org/valkyrienskies/core/impl/shadow/wing/WingManagerImpl
+	f	Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;	a	IdToGroup
+	f	I	c	idCounter
+	f	Lit/unimi/dsi/fastutil/ints/IntList;	b	windGroupIdList
+	m	(Lorg/valkyrienskies/core/api/ships/WingManagerChanges;)V	a	
+		p	1	wingManagerChanges	wingManagerChanges
+c	org/valkyrienskies/core/impl/api/LoadedServerShipInternal	
+	m	(Lorg/valkyrienskies/core/api/ships/ShipTeleportData;)V	teleportShip	
+		p	1	teleportData	teleportData
+c	org/valkyrienskies/core/impl/shadow/EM	org/valkyrienskies/core/impl/shadow/wing/WeirdObjectThatExpectToBeInTheSameModuleAsWingGroup
+c	org/valkyrienskies/core/impl/api/ShipInternal	
+	m	(IIIZDDZ)V	onSetBlock	
+		p	1	posX	posX
+		p	2	posY	posY
+		p	3	posZ	posZ
+		p	4	newBlockIsAir	newBlockIsAir
+		p	5	oldBlockMass	oldBlockMass
+		p	7	newBlockMass	newBlockMass
+		p	9	isRunningOnServer	isRunningOnServer
+	m	(Ljava/lang/String;)V	setChunkClaimDimension	
+		p	1	newDimId	newDimId
+c	org/valkyrienskies/core/impl/shadow/ED	org/valkyrienskies/core/impl/shadow/ship/LoadedShipImpl
+	f	Lorg/valkyrienskies/core/impl/shadow/ED$a;	a	Companion
+	f	Lorg/valkyrienskies/core/impl/game/ships/ShipDataCommon;	b	_commonShipData
+	f	Lorg/valkyrienskies/core/impl/game/ships/ShipDataCommon;	c	commonShipData
+	m	(Lorg/valkyrienskies/core/impl/game/ships/ShipDataCommon;)V	<init>	
+		p	1	shipDataCommon	shipDataCommon
+	m	()Lorg/valkyrienskies/core/impl/game/ships/ShipDataCommon;	a	getCommonShipData
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyTransform;)V	setFromTransform	
+		p	1	bodyTransform	bodyTransform
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;)V	unsafeSetKinematics	
+		p	1	bodyKinematics	bodyKinematics
+	m	(Ljava/lang/String;)V	setChunkClaimDimension	
+		p	1	newDimId	newDimId
+	m	(Ljava/lang/Long;)V	setBodyId	
+		p	1	newBId	newBId
+c	org/valkyrienskies/core/impl/shadow/EE	org/valkyrienskies/core/impl/shadow/ship/client/LoadedClientShipImpl
+	f	Lorg/valkyrienskies/core/api/ships/ClientShipTransformProvider;	i	clientShipTranformProvider
+	f	Lorg/valkyrienskies/core/impl/shadow/EE$a_;	a_	Companion
+	f	Lorg/joml/primitives/AABBdc;	d	renderAABB
+	f	Lorg/valkyrienskies/core/impl/game/ships/ShipDataCommon;	h	commonData
+	f	Lorg/valkyrienskies/core/api/ships/properties/ShipTransform;	c	renderTranform
+	f	Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;	b	previousRenderKinematics
+	f	Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;	e	renderKinematics
+	m	()Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;	f	getPreviousrenderKinematics
+	m	()Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;	g	getRenderKinematics
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyTransform;)V	setFromTransform	
+		p	1	bodyTransform	bodyTransform
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;)V	unsafeSetKinematics	
+		p	1	bodyKinematics	bodyKinematics
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;)V	b	setRenderKinematics
+		p	1	bodyKinematics	bodyKinematics
+	m	(Ljava/lang/String;)V	setChunkClaimDimension	
+		p	1	newDimId	newDimId
+	m	(Lorg/valkyrienskies/core/impl/game/ships/ShipDataCommon;Lcom/fasterxml/jackson/databind/JsonNode;)V	<init>	
+		p	1	shipDataCommon	shipDataCommon
+	m	(Ljava/lang/Long;)V	setBodyId	
+		p	1	newBId	newBId
+	m	(Lorg/valkyrienskies/core/api/ships/ClientShipTransformProvider;)V	setTransformProvider	
+		p	1	newTranformProvider	newTranformProvider
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;)V	a	setPreviousRenderKinematics
+		p	1	bodyKinematics	bodyKinematics
+c	org/valkyrienskies/core/impl/shadow/EF	org/valkyrienskies/core/impl/shadow/ship/server/LoadedServerShipImpl
+	f	Ljava/util/Map;	d	shipPhysicListenerMap
+	f	Ljava/util/Map;	e	serverTickListenerMap
+	f	I	f	defaultPortalCooldown
+	f	Lorg/valkyrienskies/core/impl/game/ships/ShipData;	b	shipData
+	f	Lorg/valkyrienskies/core/impl/shadow/EF$a_;	a_	Companion
+	m	()Lorg/valkyrienskies/core/impl/game/ships/ShipDataCommon;	a	getCommonShipData
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyTransform;)V	setFromTransform	
+		p	1	bodyTransform	bodyTransform
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;)V	unsafeSetKinematics	
+		p	1	bodyKinematics	bodyKinematics
+	m	(Lorg/valkyrienskies/core/impl/game/ships/ShipData;)V	<init>	
+		p	1	shipData	shipData
+	m	(I)V	a	setTeleportId
+		p	1	newTeleportId	newTeleportId
+	m	(Ljava/lang/Class;Ljava/util/function/Supplier;)Ljava/lang/Object;	getOrPutAttachment	
+		p	2	attachementCreator	attachementCreator
+		p	1	attachementClass	attachementClass
+	m	(Ljava/lang/Class;)Ljava/lang/Object;	removeAttachment	
+		p	1	attachementClass	attachementClass
+	m	()Ljava/util/Map;	e	getShiopPhysicListenerMap
+	m	(Ljava/lang/String;)V	setChunkClaimDimension	
+		p	1	newDimId	newDimId
+	m	()Ljava/util/Map;	f	getServerTickListenerMap
+	m	(Ljava/lang/Long;)V	setBodyId	
+		p	1	newBId	newBId
+	m	(Lorg/valkyrienskies/core/api/ships/ServerShipTransformProvider;)V	setTransformProvider	
+		p	1	newServerShipTranformProvider	newServerShipTranformProvider
+	m	(Z)V	setStatic	
+		p	1	b	b
+	m	(Ljava/lang/Class;Ljava/lang/Object;)V	a	registerListener
+		p	1	listenerClass	listenerClass
+		p	2	listener	listener
+	m	(Ljava/lang/Class;)Ljava/lang/Object;	getAttachment	
+		p	1	attachementClass	attachementClass
+	m	()Lorg/valkyrienskies/core/impl/game/ships/ShipData;	c	getShipData
+	m	(Ljava/lang/String;)V	setSlug	
+		p	1	dimId	dimId
+c	org/valkyrienskies/core/impl/game/ships/PhysShipImpl	
+	m	(Lorg/valkyrienskies/core/impl/game/ships/PhysShipImpl;)Ljava/lang/Object;	getBuoyantFactor$delegate	
+		p	0	phyShip	phyShip
+	m	(Lorg/valkyrienskies/core/impl/game/ships/PhysShipImpl;)Ljava/lang/Object;	getDoFluidDrag$delegate	
+		p	0	value	value
+	m	(D)V	setBuoyantFactor	
+		p	1	value	value
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyTransform;)V	setFromTransform	
+		p	1	bodyTransform	bodyTransform
+	m	(Lorg/valkyrienskies/core/api/bodies/properties/BodyKinematics;)V	unsafeSetKinematics	
+		p	1	bodyKinematics	bodyKinematics
+	m	(Ljava/util/List;)V	setPhysicsListeners$impl	
+		p	1	value	value
+	m	(Ljava/lang/Long;)V	setBodyId	
+		p	1	newId	newId
+	m	(Z)V	setDoFluidDrag	
+		p	1	value	value
+c	org/valkyrienskies/core/impl/shadow/EG	org/valkyrienskies/core/impl/shadow/ServerShipWorldImpl
+	f	Lorg/valkyrienskies/core/impl/game/AerodynamicUtilsImpl;	I	aeroUtils
+	m	(Ljava/lang/String;Ljava/util/List;)V	addTerrainUpdates	
+		p	1	dimId	dimId
+	m	(Ljava/lang/String;)V	removeDimension	
+		p	1	string	string
+	m	(IIILjava/lang/String;Lorg/valkyrienskies/core/internal/world/chunks/VsiBlockType;Lorg/valkyrienskies/core/internal/world/chunks/VsiBlockType;DD)V	onSetBlock	
+		p	7	oldMass	oldMass
+		p	9	newMass	newMass
+		p	4	dimId	dimId
+	m	(Ljava/lang/String;IIILorg/valkyrienskies/core/internal/world/chunks/VsiTerrainUpdate;)V	forceUpdateConnectivityChunk	
+		p	1	dimId	dimId
+	m	(Ljava/lang/String;Lorg/joml/Vector3dc;Ljava/lang/Double;Ljava/lang/Double;)V	updateDimension	
+		p	3	double3	double3
+		p	2	vector3dc	vector3dc
+		p	4	double4	double4
+		p	1	o	o
+	m	(Ljava/lang/String;Lorg/valkyrienskies/core/api/world/LevelYRange;Lorg/joml/Vector3dc;DD)V	addDimension	
+		p	4	double4	double4
+		p	3	vector3dc	vector3dc
+		p	1	string	string
+		p	2	levelYRange	levelYRange
+		p	6	double5	double5
+c	org/valkyrienskies/core/impl/shadow/JH$c	org/valkyrienskies/physics_api/PhysicsWorldReference$WorldIsland
+	m	(Lorg/joml/Vector3dc;D)V	b	subStep
+	m	(Lorg/joml/Vector3dc;D)V	a	preStep
+	m	()Lit/unimi/dsi/fastutil/ints/IntList;	a	getBodies
+	m	()V	b	postStep
+c	org/valkyrienskies/core/impl/shadow/DX	org/valkyrienskies/core/impl/shadow/DebugForces
+	m	(Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;Lorg/joml/Vector3dc;)V	a	addForceAtPos
+	m	(Lorg/joml/Vector3dc;)V	a	addTorques
+c	org/valkyrienskies/core/impl/shadow/JH$a	org/valkyrienskies/physics_api/PhysicsWorldReference$Companion
+	f	Lorg/valkyrienskies/core/impl/shadow/JH$a;	a	$$INSTANCE
+	f	Lorg/joml/primitives/AABBic;	b	defaultAABB
+	m	()Lorg/joml/primitives/AABBic;	a	getDefaultAABB
+c	org/valkyrienskies/core/impl/shadow/AS$b	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Co	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/AS$c	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/Cs	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/DT	org/valkyrienskies/core/impl/shadow/ObjectCommandHandler
+c	org/valkyrienskies/core/impl/shadow/DJ	
+	m	(Ljava/lang/Object;)Z	equals	
+		p	1	other	other
+c	org/valkyrienskies/core/impl/shadow/DO	org/valkyrienskies/core/impl/shadow/BlockTypesReg
+	f	Lorg/valkyrienskies/core/impl/shadow/CP;	b	stateReg

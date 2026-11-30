@@ -1,0 +1,1 @@
+mappping namespace need to be "obf	named"

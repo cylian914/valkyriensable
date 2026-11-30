@@ -1,0 +1,48 @@
+classTweaker v1 named
+accessible class net/minecraft/server/level/ChunkMap$TrackedEntity
+accessible field net/minecraft/world/level/ClipContext from Lnet/minecraft/world/phys/Vec3;
+mutable field net/minecraft/world/level/ClipContext from Lnet/minecraft/world/phys/Vec3;
+accessible field net/minecraft/world/level/ClipContext to Lnet/minecraft/world/phys/Vec3;
+mutable field net/minecraft/world/level/ClipContext to Lnet/minecraft/world/phys/Vec3;
+
+accessible field net/minecraft/client/renderer/LevelRenderer level Lnet/minecraft/client/multiplayer/ClientLevel;
+
+accessible field dev/ryanhcode/sable/sublevel/render/vanilla/VanillaChunkedSubLevelRenderData allRenderSections Lit/unimi/dsi/fastutil/objects/ObjectList;
+mutable field dev/ryanhcode/sable/sublevel/render/vanilla/VanillaChunkedSubLevelRenderData allRenderSections Lit/unimi/dsi/fastutil/objects/ObjectList;
+
+accessible class org/valkyrienskies/core/impl/shadow/ship/server/LoadedServerShipImpl
+extendable class org/valkyrienskies/core/impl/shadow/ship/server/LoadedServerShipImpl
+accessible class org/valkyrienskies/core/impl/shadow/ship/client/LoadedClientShipImpl
+extendable class org/valkyrienskies/core/impl/shadow/ship/client/LoadedClientShipImpl
+accessible class org/valkyrienskies/core/impl/shadow/ship/client/LoadedClientShipImpl
+
+accessible class org/valkyrienskies/core/impl/chunk_tracking/ShipActiveChunksSet
+extendable class org/valkyrienskies/core/impl/chunk_tracking/ShipActiveChunksSet
+
+inject-interface net/minecraft/client/Minecraft tess/vs/valkyriensable/wrapped/sable/wrapperManager/SubLevelWrapperManager
+inject-interface net/minecraft/server/MinecraftServer tess/vs/valkyriensable/wrapped/sable/wrapperManager/SubLevelWrapperManager
+inject-interface net/minecraft/world/level/Level tess/vs/valkyriensable/wrapped/sable/wrapperManager/SubLevelWrapperManager
+
+
+inject-interface dev/ryanhcode/sable/api/sublevel/SubLevelContainer tess/vs/valkyriensable/mixins/duck/sable/SubLevelContainerDuck
+inject-interface dev/ryanhcode/sable/api/sublevel/SubLevelContainer org/valkyrienskies/mod/common/IShipObjectWorldProvider
+inject-interface dev/ryanhcode/sable/api/sublevel/SubLevelContainer tess/vs/valkyriensable/wrapped/sable/wrapperManager/SubLevelWrapperManager
+
+extendable class dev/ryanhcode/sable/companion/math/BoundingBox3i
+accessible class dev/ryanhcode/sable/companion/math/BoundingBox3i
+extendable class dev/ryanhcode/sable/companion/math/BoundingBox3d
+accessible class dev/ryanhcode/sable/companion/math/BoundingBox3d
+accessible field dev/ryanhcode/sable/sublevel/SubLevel globalBounds Ldev/ryanhcode/sable/companion/math/BoundingBox3d;
+mutable field dev/ryanhcode/sable/sublevel/SubLevel globalBounds Ldev/ryanhcode/sable/companion/math/BoundingBox3d;
+accessible field dev/ryanhcode/sable/sublevel/ClientSubLevel renderPose Ldev/ryanhcode/sable/companion/math/Pose3d;
+mutable field dev/ryanhcode/sable/sublevel/ClientSubLevel renderPose Ldev/ryanhcode/sable/companion/math/Pose3d;
+
+extendable class org/valkyrienskies/physics_api/dummy_impl/DummyPhysicsWorldReference
+accessible class org/valkyrienskies/physics_api/dummy_impl/DummyPhysicsWorldReference
+
+extendable class org/valkyrienskies/core/internal/joints/VSJointPose
+accessible class org/valkyrienskies/core/internal/joints/VSJointPose
+accessible field org/valkyrienskies/core/internal/joints/VSJointPose pos Lorg/joml/Vector3dc;
+mutable field org/valkyrienskies/core/internal/joints/VSJointPose pos Lorg/joml/Vector3dc;
+accessible field org/valkyrienskies/core/internal/joints/VSJointPose rot Lorg/joml/Quaterniondc;
+mutable field org/valkyrienskies/core/internal/joints/VSJointPose rot Lorg/joml/Quaterniondc;

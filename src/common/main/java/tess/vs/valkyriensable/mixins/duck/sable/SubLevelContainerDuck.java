@@ -1,0 +1,11 @@
+package tess.vs.valkyriensable.mixins.duck.sable;
+
+import dev.ryanhcode.sable.sublevel.SubLevel;
+
+import java.util.List;
+
+public interface SubLevelContainerDuck {
+    List<? extends SubLevel> getSublevelWithoutShip();
+
+    int getShipyardToContainerSize();
+}

@@ -1,6 +1,0 @@
-accessWidener	v2	named
-
-# For including entities on ships getting send to the client
-accessible  class   net/minecraft/server/level/ChunkMap$TrackedEntity
-mutable field net/minecraft/world/level/ClipContext from Lnet/minecraft/world/phys/Vec3;
-mutable field net/minecraft/world/level/ClipContext to Lnet/minecraft/world/phys/Vec3;
